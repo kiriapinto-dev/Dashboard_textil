@@ -1,0 +1,826 @@
+Rollo;Tipo_de_tela;Fecha_Recepción;Color;Peso_etiqueta;Metros_etiquetas;Metros_taller;Peso_Plegadora;Estatus;Tipo_Defecto;Rendimiento_teorico_proveedor;Rendimiento_Taller;Frecuencia
+1;Jabón;2025-12-08;Blanco;31.4;0.0;110.81;31.7;Aprobado con Desviación;Huecos;3.53;3.5;Frecuente
+2;Jabón;2025-12-08;Blanco;31.9;0.0;111.31;32.35;Rechazado;Idos, Huecos;3.49;3.44;Frecuente
+3;Jabón;2025-12-08;Blanco;31.8;0.0;108.95;32.05;Aprobado con Desviación;Idos;3.43;3.4;Frecuente
+1;Jabón;2025-12-08;Verde Militar;31.0;0.0;105.68;31.1;Aprobado con Desviación;Idos;3.41;3.4;Frecuente
+2;Jabón;2025-12-08;Verde Militar;31.52;0.0;106.6;31.5;Aprobado con Desviación;Idos;3.38;3.38;Puntual
+3;Jabón;2025-12-08;Verde Militar;23.23;0.0;79.94;22.95;Aprobado con Desviación;Idos;3.44;3.48;Puntual
+4;Jabón;2025-12-08;Verde Militar;17.6;0.0;58.05;17.85;Aprobado con Desviación;Idos;3.3;3.25;Puntual
+1;Jabón;2025-12-08;Azul Marino;21.0;0.0;71.01;21.0;Aprobado con Desviación;Idos;3.38;3.38;Puntual
+1;Jabón;2025-12-08;Rosado Pastel;19.8;0.0;58.62;19.8;Aprobado con Desviación;Idos;2.96;2.96;Frecuente
+2;Jabón;2025-12-08;Rosado Pastel;20.2;0.0;67.38;20.05;Aprobado con Desviación;Idos;3.34;3.36;Frecuente
+1;Jabón;2025-12-08;Gris Claro;28.0;0.0;98.0;28.0;Rechazado;Idos, Marcas de Agua;3.5;3.5;Frecuente
+2;Jabón;2025-12-08;Gris Claro;29.0;0.0;97.18;28.85;Rechazado;Idos;3.35;3.37;Frecuente
+1;Jabón;2025-03-09;Vinotinto;6.5;0.0;22.58;6.3;Aprobado con Desviación;Ninguno;3.47;3.58;Ninguno
+2;Jabón;2025-03-09;Vinotinto;8.55;0.0;26.55;8.45;Aprobado;Ninguno;3.11;3.14;Ninguno
+3;Jabón;2025-03-09;Vinotinto;6.8;0.0;22.26;6.7;Aprobado con Desviación;Idos, Marcas de Agua;3.27;3.32;Puntual
+4;Jabón;2025-03-09;Vinotinto;15.18;0.0;50.56;15.1;Aprobado con Desviación;Idos;3.33;3.35;Puntual
+1;Jabón;;Blanco;26.6;0.0;89.8;26.55;Aprobado;Ninguno;3.38;3.38;Ninguno
+2;Jabón;;Blanco;13.2;0.0;47.25;13.95;Aprobado con Desviación;Manchas;3.58;3.39;Puntual
+3;Jabón;;Blanco;13.0;0.0;44.19;13.2;Aprobado;Ninguno;3.4;3.35;Ninguno
+4;Jabón;;Blanco;9.2;0.0;32.43;9.55;Aprobado;Ninguno;3.53;3.4;Ninguno
+5;Jabón;;Blanco;9.2;0.0;30.87;9.3;Aprobado;Ninguno;3.36;3.32;Ninguno
+6;Jabón;;Blanco;11.1;0.0;38.54;11.15;Aprobado con Desviación;Manchas;3.47;3.46;Puntual
+7;Jabón;;Blanco;8.0;0.0;26.81;8.1;Aprobado;Ninguno;3.35;3.31;Ninguno
+1;Jabón;;Negro;30.3;0.0;95.83;30.5;Aprobado;Ninguno;3.16;3.14;Ninguno
+2;Jabón;;Negro;30.5;0.0;97.5;30.55;Aprobado con Desviación;Idos;3.2;3.19;Puntual
+3;Jabón;;Negro;30.0;0.0;95.68;30.25;Aprobado con Desviación;Idos;3.19;3.16;Puntual
+4;Jabón;;Negro;30.3;0.0;95.12;30.55;Aprobado;Ninguno;3.14;3.11;Ninguno
+5;Jabón;;Negro;30.3;0.0;97.72;30.4;Aprobado con Desviación;Idos;3.23;3.21;Puntual
+6;Jabón;;Negro;27.0;0.0;88.01;27.05;Aprobado;Ninguno;3.26;3.25;Ninguno
+7;Jabón;;Negro;25.1;0.0;83.41;24.65;Rechazado;Ninguno;3.32;3.38;Ninguno
+1;Jabón;;Vinotinto;28.6;0.0;84.17;29.2;Aprobado;Ninguno;2.94;2.88;Ninguno
+2;Jabón;;Vinotinto;28.4;0.0;94.92;28.8;Aprobado con Desviación;Idos;3.34;3.3;Puntual
+1;Jabón;;Azul Cielo;20.3;0.0;75.1;20.35;Aprobado;Ninguno;3.7;3.69;Ninguno
+1;Jabón;;Rosado Pastel;20.6;0.0;75.1;20.2;Rechazado;Ninguno;3.65;3.72;Ninguno
+1;Jabón;;Verde Militar;20.2;0.0;64.55;19.7;Aprobado con Desviación;Ninguno;3.2;3.28;Ninguno
+1;Jabón;;Azul Marino;20.7;0.0;68.17;20.6;Aprobado con Desviación;Idos;3.29;3.31;Puntual
+1;Jabón;;Gris Claro;20.2;0.0;67.32;20.55;Aprobado;Ninguno;3.33;3.28;Ninguno
+1;Jabón;;Blanco;30.4;0.0;100.71;30.55;Aprobado;Ninguno;3.31;3.3;Ninguno
+2;Jabón;;Blanco;31.9;0.0;104.97;32.5;Aprobado con Desviación;Idos;3.29;3.23;Frecuente
+12;Jabón;;Blanco;29.4;0.0;99.1;29.3;Aprobado;Ninguno;3.37;3.38;Ninguno
+18;Jabón;;Blanco;8.4;0.0;30.0;9.1;Aprobado;Ninguno;3.57;3.3;Ninguno
+19;Jabón;;Blanco;9.4;0.0;31.0;9.5;Aprobado;Ninguno;3.3;3.26;Ninguno
+1;Jabón;;Aguamarine;20.9;0.0;65.0;20.3;Rechazado;Manchas, Huecos;3.11;3.2;Puntual
+3;Jabón;;Verde Militar;30.3;0.0;99.16;30.6;Aprobado con Desviación;Idos;3.27;3.24;Puntual
+1;Jabón;;Azul Marino;21.3;0.0;66.97;21.4;Aprobado;Ninguno;3.14;3.13;Ninguno
+10;Jabón;;Lavanda;7.7;0.0;24.3;7.75;Aprobado;Ninguno;3.16;3.14;Ninguno
+3;Jabón;;Blanco;24.9;0.0;83.18;25.4;Aprobado;Idos;3.34;3.27;Puntual
+8;Jabón;;Blanco;29.9;0.0;98.34;29.2;Aprobado;Idos;3.29;3.37;Puntual
+10;Jabón;;Blanco;28.4;0.0;94.07;28.75;Aprobado con Desviación;Idos;3.31;3.27;Puntual
+4;Jabón;;Blanco;19.4;0.0;60.4;19.45;Aprobado con Desviación;Idos;3.11;3.11;Frecuente
+11;Jabón;;Blanco;29.9;0.0;98.48;30.2;Aprobado con Desviación;Idos;3.29;3.26;Puntual
+5;Jabón;;Blanco;16.9;0.0;54.79;17.25;Aprobado;Ninguno;3.24;3.18;Ninguno
+15;Jabón;;Blanco;13.9;0.0;45.82;14.3;Aprobado;Ninguno;3.3;3.2;Ninguno
+6;Jabón;;Blanco;16.4;0.0;55.43;16.65;Aprobado;Idos;3.38;3.33;Puntual
+9;Jabón;;Blanco;13.4;0.0;48.3;13.8;Aprobado;Idos;3.6;3.5;Frecuente
+16;Jabón;;Blanco;13.4;0.0;45.96;13.5;Aprobado con Desviación;Idos;3.43;3.4;Puntual
+17;Jabón;;Blanco;11.9;0.0;38.47;12.0;Aprobado;Ninguno;3.23;3.21;Ninguno
+7;Jabón;;Blanco;30.9;0.0;97.25;31.55;Aprobado con Desviación;Idos;3.15;3.08;Puntual
+13;Jabón;;Blanco;29.9;0.0;97.7;30.45;Aprobado;Ninguno;3.27;3.21;Ninguno
+14;Jabón;;Blanco;28.6;0.0;98.96;28.75;Aprobado con Desviación;Idos;3.46;3.44;Frecuente
+1;Jabón;;Gris;22.0;0.0;74.61;21.8;Rechazado;Idos;3.39;3.42;Frecuente
+2;Jabón;;Gris;29.9;0.0;108.62;29.25;Rechazado;Idos;3.63;3.71;Frecuente
+3;Jabón;;Gris;11.5;0.0;41.03;11.1;Rechazado;Idos;3.57;3.7;Puntual
+1;Jabón;2025-03-11;Vinotinto;28.7;0.0;90.03;28.45;Aprobado con Desviación;Idos, Manchas, Huecos;3.14;3.16;Frecuente
+5;Jabón;2025-03-11;Vinotinto;9.7;0.0;31.94;9.7;Aprobado con Desviación;Idos, Manchas;3.29;3.29;Frecuente
+2;Jabón;2025-03-11;Vinotinto;32.5;0.0;103.91;32.8;Aprobado con Desviación;Idos;3.2;3.17;Frecuente
+3;Jabón;2025-03-11;Vinotinto;28.8;0.0;99.45;29.0;Aprobado con Desviación;Idos, Manchas;3.45;3.43;Frecuente
+4;Jabón;2025-03-11;Vinotinto;29.4;0.0;101.8;29.55;Aprobado con Desviación;Idos;3.46;3.45;Frecuente
+1;Jabón;2025-04-11;Verde Militar;21.1;0.0;69.91;21.35;Aprobado;Idos, Marcas de Agua;3.31;3.27;Frecuente
+2;Jabón;2025-04-11;Verde Militar;19.5;0.0;69.29;19.25;Aprobado con Desviación;Idos;3.55;3.6;Frecuente
+11;Jabón;2025-05-11;Lavanda;8.4;0.0;27.4;7.8;Aprobado con Desviación;Ninguno;3.26;3.51;Ninguno
+7;Jabón;2025-05-11;Lavanda;5.0;0.0;12.25;4.9;Aprobado;Ninguno;2.45;2.5;Ninguno
+6;Jabón;2025-05-11;Lavanda;4.45;0.0;12.26;4.4;Aprobado;Ninguno;2.76;2.79;Ninguno
+8;Jabón;2025-05-11;Lavanda;3.85;0.0;10.27;3.65;Aprobado;Ninguno;2.67;2.81;Ninguno
+3;Jabón;2025-05-11;Lavanda;4.3;0.0;12.72;4.25;Aprobado;Ninguno;2.96;2.99;Ninguno
+9;Jabón;2025-05-11;Lavanda;5.04;0.0;28.48;5.2;Aprobado;Ninguno;5.65;5.48;Ninguno
+4;Jabón;2025-05-11;Lavanda;11.0;0.0;35.64;10.9;Aprobado con Desviación;Idos;3.24;3.27;Frecuente
+12;Jabón;2025-05-11;Lavanda;9.1;0.0;29.59;9.35;Aprobado con Desviación;Idos;3.25;3.16;Frecuente
+5;Jabón;2025-05-11;Lavanda;12.8;0.0;43.22;12.85;Aprobado con Desviación;Idos, Marcas de Agua;3.38;3.36;Frecuente
+1;Jabón;2025-05-11;Lavanda;9.0;0.0;31.15;9.25;Aprobado con Desviación;Ninguno;3.46;3.37;Ninguno
+2;Jabón;2025-05-11;Lavanda;3.95;0.0;11.46;3.95;Aprobado con Desviación;Ninguno;2.9;2.9;Ninguno
+1;Jabón;2025-05-11;Rojo;21.4;0.0;73.67;21.05;Aprobado con Desviación;Manchas;3.44;3.5;Puntual
+1;Jabón;2025-05-11;Negro;24.9;0.0;81.1;25.25;Aprobado con Desviación;Idos;3.26;3.21;Frecuente
+2;Jabón;2025-05-11;Negro;32.7;0.0;109.25;32.8;Aprobado;Ninguno;3.34;3.33;Ninguno
+3;Jabón;2025-05-11;Negro;24.0;0.0;81.42;24.1;Aprobado;Idos;3.39;3.38;Puntual
+4;Jabón;2025-05-11;Negro;31.5;0.0;103.8;31.75;Aprobado con Desviación;Idos;3.3;3.27;Puntual
+5;Jabón;2025-05-11;Negro;30.7;0.0;100.14;31.1;Aprobado con Desviación;Idos;3.26;3.22;Frecuente
+6;Jabón;2025-05-11;Negro;34.7;0.0;117.42;34.5;Aprobado con Desviación;Idos, Marcas de Agua;3.38;3.4;Frecuente
+7;Jabón;2025-05-11;Negro;27.4;0.0;92.3;27.5;Aprobado con Desviación;Idos, Marcas de Agua;3.37;3.36;Frecuente
+8;Jabón;2025-05-11;Negro;14.8;0.0;46.98;14.4;Aprobado;Ninguno;3.17;3.26;Ninguno
+9;Jabón;2025-05-11;Negro;11.0;0.0;34.8;10.85;Aprobado;Idos;3.16;3.21;Puntual
+10;Jabón;2025-05-11;Negro;9.6;0.0;29.86;10.0;Aprobado con Desviación;Idos;3.11;2.99;Frecuente
+11;Jabón;2025-05-11;Negro;10.0;0.0;32.54;9.9;Aprobado con Desviación;Idos;3.25;3.29;Frecuente
+1;Jabón;;Aguamarine;15.7;0.0;48.62;15.5;Aprobado con Desviación;Idos;3.1;3.14;Frecuente
+1;Jabón;;Verde Militar;29.1;0.0;95.59;29.15;Aprobado;Ninguno;3.28;3.28;Ninguno
+1;Jabón;;Azul Rey;20.3;0.0;61.06;20.4;Aprobado;Idos;3.01;2.99;Puntual
+1;Jabón;;Gris Claro;14.4;0.0;49.0;14.15;Aprobado con Desviación;Idos;3.4;3.46;Puntual
+1;Jabón;;Azul Marino;25.4;0.0;83.04;25.65;Aprobado;Idos;3.27;3.24;Frecuente
+2;Jabón;;Azul Marino;30.7;0.0;101.23;30.5;Aprobado con Desviación;Idos, Marcas de Agua;3.3;3.32;Frecuente
+1;Jabón;;Vinotinto;20.0;0.0;66.7;19.55;Aprobado con Desviación;Huecos, Empates, Marcas de Agua;3.34;3.41;Frecuente
+1;Jabón;;Amarillo Neón;20.1;0.0;68.22;20.55;Aprobado;Idos;3.39;3.32;Puntual
+1;Jabón;;Rojo;20.0;0.0;67.13;19.65;Aprobado;Idos, Huecos;3.36;3.42;Frecuente
+1;Jabón;;Rosado Pastel;20.0;0.0;60.61;20.0;Aprobado;Ninguno;3.03;3.03;Ninguno
+1;Jabón;;Lavanda;30.0;0.0;99.0;29.7;Aprobado con Desviación;Manchas;3.3;3.33;Puntual
+23;Jabón;2025-01-12;Blanco;28.3;0.0;97.32;28.6;Aprobado;Idos, Manchas;3.44;3.4;Frecuente
+13;Jabón;2025-01-12;Blanco;28.8;0.0;94.03;29.15;Aprobado;Idos;3.26;3.23;Frecuente
+12;Jabón;2025-01-12;Blanco;28.1;0.0;96.16;28.2;Aprobado;Idos, Sucio, Huecos;3.42;3.41;Frecuente
+24;Jabón;2025-01-12;Blanco;14.3;0.0;49.9;14.75;Aprobado;Idos, Manchas;3.49;3.38;Frecuente
+20;Jabón;2025-01-12;Blanco;26.1;0.0;90.01;26.25;Aprobado;Idos, Sucio;3.45;3.43;Puntual
+22;Jabón;2025-01-12;Blanco;22.7;0.0;71.27;22.75;Aprobado;Idos;3.14;3.13;Puntual
+21;Jabón;2025-01-12;Blanco;12.0;0.0;41.63;12.15;Aprobado;Idos, Marcas de Agua;3.47;3.43;Puntual
+19;Jabón;2025-01-12;Blanco;29.3;0.0;96.85;28.6;Aprobado;Idos;3.31;3.39;Frecuente
+1;Jabón;2025-01-12;Lila;20.1;0.0;69.25;20.15;Aprobado;Idos, Marcas de Agua;3.45;3.44;Puntual
+3;Jabón;2025-01-12;Azul Rey;14.2;0.0;44.92;14.1;Aprobado;Idos, Marcas de Agua;3.16;3.19;Puntual
+2;Jabón;2025-03-12;Azul Rey;19.0;0.0;66.4;19.1;Aprobado;Idos, Marcas de Agua;3.49;3.48;Puntual
+1;Jabón;2025-03-12;Blanco;29.4;0.0;97.25;29.4;Aprobado;Manchas, Sucio;3.31;3.31;Frecuente
+2;Jabón;2025-03-12;Blanco;29.9;0.0;97.25;30.05;Aprobado;Idos;3.25;3.24;Frecuente
+1;Jabón;2025-03-12;Blanco;30.4;0.0;96.21;30.45;Aprobado;Idos;3.16;3.16;Frecuente
+3;Jabón;2025-03-12;Blanco;30.9;0.0;103.58;31.15;Aprobado;Ninguno;3.35;3.33;Ninguno
+7;Jabón;2025-03-12;Blanco;8.4;0.0;24.93;8.25;Aprobado;Idos;2.97;3.02;Puntual
+6;Jabón;2025-03-12;Blanco;23.9;0.0;73.97;23.9;Aprobado;Idos;3.09;3.09;Puntual
+4;Jabón;2025-03-12;Blanco;30.4;0.0;97.25;30.4;Aprobado;Ninguno;3.2;3.2;Ninguno
+1;Jabón;2025-03-12;Amarillo Neón;20.3;0.0;67.95;20.3;Aprobado;Idos, Manchas;3.35;3.35;Frecuente
+1;Jabón;2025-03-12;Azul Rey;9.4;0.0;31.16;9.5;Aprobado con Desviación;Idos, Marcas de Agua;3.31;3.28;Frecuente
+5;Jabón;2025-03-12;Verde Militar;16.5;0.0;53.89;16.4;Aprobado;Idos;3.27;3.29;Puntual
+9;Jabón;2025-03-12;Verde Militar;29.6;0.0;0.0;29.15;Aprobado;Idos, Marcas de Agua;0.0;0.0;Frecuente
+6;Jabón;2025-04-12;Lavanda;28.2;0.0;94.03;28.45;Aprobado;Ninguno;3.33;3.31;Ninguno
+4;Jabón;2025-04-12;Lavanda;30.1;0.0;100.22;30.05;Aprobado con Desviación;Idos, Manchas;3.33;3.34;Frecuente
+1;Jabón;2025-04-12;Lavanda;30.4;0.0;101.64;30.6;Aprobado;Idos;3.34;3.32;Frecuente
+3;Jabón;2025-04-12;Lavanda;31.8;0.0;105.7;31.95;Aprobado con Desviación;Idos, Marcas de Agua;3.32;3.31;Frecuente
+2;Jabón;2025-04-12;Lavanda;31.3;0.0;104.59;31.55;Aprobado con Desviación;Idos, Marcas de Agua;3.34;3.32;Frecuente
+5;Jabón;2025-04-12;Lavanda;29.0;0.0;99.7;29.15;Aprobado con Desviación;Idos, Sucio;3.44;3.42;Frecuente
+7;Jabón;2025-04-12;Aguamarine;31.6;0.0;107.14;31.5;Aprobado con Desviación;Idos;3.39;3.4;Frecuente
+3;Jabón;2025-04-12;Aguamarine;15.71;0.0;48.82;15.6;Aprobado con Desviación;Idos;3.11;3.13;Puntual
+2;Jabón;2025-04-12;Aguamarine;17.4;0.0;53.29;17.5;Aprobado;Idos;3.06;3.05;Frecuente
+10;Jabón;2025-04-12;Aguamarine;31.0;0.0;101.64;31.2;Aprobado con Desviación;Idos, Huecos;3.28;3.26;Frecuente
+8;Jabón;2025-04-12;Aguamarine;31.7;0.0;99.28;31.8;Aprobado con Desviación;Huecos;3.13;3.12;Frecuente
+4;Jabón;2025-04-12;Aguamarine;17.0;0.0;54.16;16.8;Rechazado;Ninguno;3.19;3.22;Ninguno
+5;Jabón;2025-04-12;Aguamarine;16.6;0.0;49.4;16.1;Aprobado;Idos, Huecos;2.98;3.07;Frecuente
+6;Jabón;2025-04-12;Aguamarine;31.9;0.0;101.31;31.7;Rechazado;Ninguno;3.18;3.2;Ninguno
+9;Jabón;2025-04-12;Aguamarine;30.7;0.0;97.31;30.7;Aprobado;Idos;3.17;3.17;Frecuente
+4;Jabón;2025-04-12;Verde Militar;22.7;0.0;72.84;22.75;Aprobado;Idos;3.21;3.2;Frecuente
+4;Jabón;2025-04-12;Azul Marino;13.4;0.0;45.35;13.55;Aprobado con Desviación;Idos, Huecos, Marcas de Agua;3.38;3.35;Frecuente
+13;Jabón;2025-04-12;Azul Marino;31.1;0.0;104.93;31.5;Aprobado con Desviación;Idos, Marcas de Agua;3.37;3.33;Frecuente
+12;Jabón;2025-04-12;Azul Marino;26.6;0.0;100.0;29.9;Aprobado;Idos;3.76;3.34;Frecuente
+3;Jabón;2025-04-12;Gris Claro;8.4;0.0;29.23;8.4;Aprobado;Idos;3.48;3.48;Puntual
+11;Jabón;2025-04-12;Gris Claro;10.7;0.0;36.5;10.75;Aprobado;Idos;3.41;3.4;Puntual
+8;Jabón;2025-04-12;Gris Claro;13.2;0.0;0.0;13.15;Aprobado;Idos, Marcas de Agua;0.0;0.0;Frecuente
+2;Jabón;2025-04-12;Gris Claro;9.8;0.0;34.4;10.0;Aprobado;Ninguno;3.51;3.44;Ninguno
+10;Jabón;2025-04-12;Gris Claro;11.0;0.0;36.79;11.1;Aprobado;Idos;3.34;3.31;Puntual
+1;Jabón;2025-04-12;Gris Claro;18.2;0.0;63.21;18.3;Aprobado;Idos;3.47;3.45;Frecuente
+6;Jabón;2025-04-12;Verde Militar;15.5;0.0;46.63;15.6;Aprobado;Marcas de Agua;3.01;2.99;Puntual
+10;Jabón;2025-05-12;Verde Militar;28.8;0.0;97.45;29.0;Aprobado con Desviación;Idos, Marcas de Agua;3.38;3.36;Frecuente
+1;Jabón;2025-05-12;Lila;20.1;0.0;63.67;20.2;Aprobado;Idos, Huecos;3.17;3.15;Frecuente
+7;Jabón;2025-05-12;Gris Claro;17.1;0.0;59.24;17.7;Aprobado;Idos;3.46;3.35;Puntual
+3;Jabón;2025-05-12;Vinotinto;31.5;0.0;102.21;31.95;Aprobado;Idos, Marcas de Agua;3.24;3.2;Frecuente
+1;Jabón;2025-05-12;Rosado Pastel;20.3;0.0;61.64;20.35;Aprobado;Idos;3.04;3.03;Puntual
+14;Jabón;2025-05-12;Azul Marino;30.8;0.0;99.68;31.1;Aprobado;Ninguno;3.24;3.21;Ninguno
+1;Jabón;2025-05-12;Rojo;20.2;0.0;67.43;20.45;Aprobado;Marcas de Agua;3.34;3.3;Puntual
+5;Jabón;2025-05-12;Gris Claro;12.2;0.0;41.95;12.45;Aprobado;Ninguno;3.44;3.37;Ninguno
+9;Jabón;2025-05-12;Gris Claro;22.3;0.0;77.61;22.35;Aprobado con Desviación;Idos, Huecos;3.48;3.47;Frecuente
+4;Jabón;2025-05-12;Gris Claro;11.2;0.0;38.55;11.35;Aprobado con Desviación;Idos, Marcas de Agua;3.44;3.4;Frecuente
+6;Jabón;2025-05-12;Gris Claro;13.9;0.0;48.16;13.95;Aprobado;Idos, Marcas de Agua;3.46;3.45;Frecuente
+9;Jabón;2025-05-12;Negro;11.4;0.0;33.85;11.65;Aprobado con Desviación;Idos;2.97;2.91;Puntual
+10;Jabón;2025-05-12;Negro;14.3;0.0;44.17;14.6;Aprobado;Marcas de Agua;3.09;3.03;Frecuente
+15;Jabón;2025-05-12;Negro;17.6;0.0;56.61;17.6;Aprobado con Desviación;Huecos, Marcas de Agua;3.22;3.22;Puntual
+15;Jabón;2025-05-12;Blanco;28.8;0.0;98.81;28.8;Aprobado;Idos;3.43;3.43;Frecuente
+14;Jabón;2025-05-12;Blanco;29.5;0.0;95.81;29.75;Aprobado;Idos;3.25;3.22;Frecuente
+16;Jabón;2025-05-12;Blanco;29.3;0.0;96.69;29.25;Aprobado con Desviación;Sucio;3.3;3.31;Frecuente
+17;Jabón;2025-05-12;Blanco;29.1;0.0;95.18;29.35;Aprobado con Desviación;Idos;3.27;3.24;Frecuente
+9;Jabón;2025-05-12;Blanco;24.9;0.0;78.92;24.8;Aprobado;Ninguno;3.17;3.18;Ninguno
+10;Jabón;2025-05-12;Blanco;30.0;0.0;91.28;30.0;Aprobado;Idos;3.04;3.04;Frecuente
+8;Jabón;2025-05-12;Blanco;13.4;0.0;47.12;14.75;Aprobado con Desviación;Idos, Manchas;3.52;3.19;Frecuente
+11;Jabón;2025-05-12;Blanco;17.4;0.0;56.41;17.15;Aprobado con Desviación;Idos;3.24;3.29;Frecuente
+1;Jabón;2025-05-12;Vinotinto;30.3;0.0;95.15;29.5;Aprobado con Desviación;Idos, Marcas de Agua;3.14;3.23;Frecuente
+7;Jabón;2025-05-12;Verde Militar;30.0;0.0;95.55;29.85;Aprobado;Marcas de Agua;3.19;3.2;Puntual
+11;Jabón;2025-05-12;Azul Marino;25.7;0.0;89.05;25.85;Aprobado con Desviación;Idos, Marcas de Agua;3.46;3.44;Frecuente
+9;Jabón;2025-06-12;Blanco;30.0;0.0;96.86;30.3;Aprobado;Ninguno;3.23;3.2;Ninguno
+7;Jabón;2025-06-12;Negro;19.3;0.0;68.6;19.6;Aprobado;Huecos, Marcas de Agua;3.55;3.5;Frecuente
+13;Jabón;2025-06-12;Negro;17.6;0.0;59.4;17.85;Aprobado;Idos, Marcas de Agua;3.38;3.33;Puntual
+4;Jabón;2025-06-12;Negro;30.4;0.0;101.51;30.3;Aprobado;Idos;3.34;3.35;Frecuente
+3;Jabón;2025-06-12;Negro;18.9;0.0;0.0;18.7;Aprobado;Idos;0.0;0.0;Frecuente
+12;Jabón;2025-06-12;Negro;17.9;0.0;53.72;17.95;Aprobado con Desviación;Idos, Marcas de Agua;3.0;2.99;Frecuente
+6;Jabón;2025-06-12;Negro;19.9;0.0;65.81;17.9;Aprobado;Ninguno;3.31;3.68;Ninguno
+11;Jabón;2025-06-12;Negro;21.6;0.0;72.18;21.65;Aprobado;Marcas de Agua;3.34;3.33;Frecuente
+8;Jabón;2025-06-12;Negro;31.2;0.0;91.05;31.3;Aprobado;Idos;2.92;2.91;Puntual
+2;Jabón;2025-06-12;Negro;30.8;0.0;77.92;30.6;Aprobado;Idos, Huecos;2.53;2.55;Frecuente
+5;Jabón;2025-06-12;Negro;18.3;0.0;59.43;18.3;Aprobado con Desviación;Idos, Huecos, Marcas de Agua;3.25;3.25;Puntual
+14;Jabón;2025-06-12;Negro;17.5;0.0;80.14;15.85;Aprobado;Huecos, Marcas de Agua;4.58;5.06;Puntual
+1,1;Jabón;2025-06-12;Negro;24.5;0.0;81.11;24.4;Aprobado;Idos;3.31;3.32;Puntual
+11;Jabón;2025-06-12;Negro;29.4;0.0;96.83;29.75;Aprobado con Desviación;Idos;3.29;3.25;Frecuente
+1;Jabón;2025-06-12;Negro;30.8;0.0;102.09;30.7;Aprobado;Ninguno;3.31;3.33;Ninguno
+3;Jabón;2025-06-12;Verde Militar;21.0;0.0;68.9;20.95;Aprobado con Desviación;Idos, Marcas de Agua;3.28;3.29;Frecuente
+1;Jabón;2025-06-12;Verde Militar;29.0;0.0;94.49;29.0;Aprobado;Idos, Marcas de Agua;3.26;3.26;Frecuente
+2;Jabón;2025-06-12;Verde Militar;29.0;0.0;91.39;28.9;Aprobado;Marcas de Agua;3.15;3.16;Puntual
+8;Jabón;2025-06-12;Verde Militar;29.4;0.0;97.48;29.55;Aprobado con Desviación;Idos, Marcas de Agua;3.32;3.3;Frecuente
+3;Jabón;2025-06-12;Azul Marino;29.9;0.0;98.23;30.05;Aprobado con Desviación;Idos, Marcas de Agua;3.29;3.27;Frecuente
+10;Jabón;2025-06-12;Azul Marino;23.9;0.0;78.53;23.25;Aprobado con Desviación;Idos, Marcas de Agua;3.29;3.38;Puntual
+1;Jabón;2025-06-12;Azul Marino;27.3;0.0;87.78;27.6;Aprobado con Desviación;Idos, Manchas;3.22;3.18;Frecuente
+9;Jabón;2025-06-12;Azul Marino;30.0;0.0;100.13;30.35;Aprobado con Desviación;Marcas de Agua;3.34;3.3;Puntual
+6;Jabón;2025-06-12;Azul Marino;27.0;0.0;84.76;27.45;Aprobado;Ninguno;3.14;3.09;Ninguno
+5;Jabón;2025-06-12;Azul Marino;21.7;0.0;71.13;22.0;Aprobado;Ninguno;3.28;3.23;Ninguno
+7;Jabón;2025-06-12;Azul Marino;28.9;0.0;97.08;29.1;Aprobado;Idos;3.36;3.34;Frecuente
+2;Jabón;2025-06-12;Azul Marino;31.5;0.0;100.35;31.95;Aprobado;Idos;3.19;3.14;Puntual
+8;Jabón;2025-06-12;Azul Marino;31.3;0.0;103.28;31.75;Aprobado;Marcas de Agua;3.3;3.25;Puntual
+1;Jabón;;Rojo;10.9;0.0;35.68;11.14;Aprobado;Idos, Manchas;3.27;3.2;Frecuente
+3;Jabón;;Amarillo Neón;24.8;0.0;80.05;26.06;Rechazado;Idos, Manchas;3.23;3.07;Frecuente
+1;Jabón;;Aguamarine;13.4;0.0;43.45;13.5;Aprobado;Idos;3.24;3.22;Frecuente
+1;Jabón;;Lavanda;15.6;0.0;52.41;15.82;Aprobado;Idos;3.36;3.31;Frecuente
+3;Jabón;;Verde Militar;31.2;0.0;100.02;31.64;Aprobado con Desviación;Idos, Huecos;3.21;3.16;Frecuente
+2;Jabón;;Amarillo Neón;29.4;0.0;91.74;28.78;Aprobado;Idos, Manchas;3.12;3.19;Frecuente
+1;Jabón;;Azul Marino;31.1;0.0;102.12;31.38;Aprobado;Idos, Manchas, Huecos;3.28;3.25;Frecuente
+2;Jabón;;Verde Militar;30.0;0.0;101.88;30.2;Aprobado;Idos;3.4;3.37;Frecuente
+1;Jabón;;Azul Rey;29.6;0.0;102.1;29.74;Aprobado;Idos, Manchas, Huecos, Marcas de Agua;3.45;3.43;Frecuente
+1;Jabón;;Verde Militar;30.5;0.0;99.45;30.64;Aprobado;Idos;3.26;3.25;Puntual
+1;Jabón;;Amarillo Neón;28.7;0.0;104.96;28.0;Rechazado;Manchas;3.66;3.75;Frecuente
+8;Jabón;;Azul Rey;19.7;0.0;63.79;19.39;Aprobado con Desviación;Idos;3.24;3.29;Frecuente
+9;Jabón;;Azul Rey;12.0;0.0;39.58;12.16;Aprobado;Idos;3.3;3.25;Puntual
+5;Jabón;;Azul Marino;6.3;0.0;19.99;6.5;Aprobado;Idos, Manchas;3.17;3.08;Puntual
+6;Jabón;;Azul Rey;19.8;0.0;68.48;19.98;Aprobado;Idos, Marcas de Agua;3.46;3.43;Frecuente
+4;Jabón;;Azul Rey;21.6;0.0;72.45;21.74;Aprobado;Idos, Marcas de Agua;3.35;3.33;Frecuente
+7;Jabón;;Azul Rey;19.9;0.0;68.19;20.16;Aprobado;Idos, Marcas de Agua;3.43;3.38;Frecuente
+5;Jabón;;Azul Rey;21.2;0.0;70.45;21.14;Aprobado;Idos;3.32;3.33;Frecuente
+4;Jabón;;Azul Marino;12.3;0.0;41.48;12.38;Rechazado;Idos;3.37;3.35;Frecuente
+6;Jabón;;Negro;7.7;0.0;24.95;8.04;Aprobado;Ninguno;3.24;3.1;Ninguno
+4;Jabón;;Negro;28.7;0.0;97.29;29.12;Aprobado;Idos, Manchas, Marcas de Agua;3.39;3.34;Frecuente
+3;Jabón;;Azul Rey;30.0;0.0;99.92;30.2;Aprobado;Idos;3.33;3.31;Frecuente
+5;Jabón;;Negro;28.6;0.0;98.57;28.86;Aprobado;Idos, Huecos;3.45;3.42;Frecuente
+3;Jabón;;Azul Marino;24.8;0.0;80.3;25.02;Aprobado;Idos, Marcas de Agua;3.24;3.21;Frecuente
+3;Jabón;;Negro;28.5;0.0;96.04;29.2;Aprobado con Desviación;Idos, Manchas, Marcas de Agua;3.37;3.29;Frecuente
+1;Jabón;;Negro;31.6;0.0;97.01;31.08;Aprobado;Marcas de Agua;3.07;3.12;Puntual
+2;Jabón;;Negro;29.8;0.0;96.71;29.9;Aprobado con Desviación;Idos, Huecos;3.25;3.23;Frecuente
+2;Jabón;;Azul Marino;32.9;0.0;107.72;33.2;Aprobado;Idos, Marcas de Agua;3.27;3.24;Frecuente
+2;Jabón;;Azul Rey;29.7;0.0;100.12;29.92;Aprobado;Idos, Marcas de Agua;3.37;3.35;Frecuente
+19;Jabón;;Blanco;7.3;0.0;27.24;7.6;Aprobado con Desviación;Ninguno;3.73;3.58;Ninguno
+30;Jabón;;Blanco;6.6;0.0;23.28;6.6;Aprobado;Marcas de Agua;3.53;3.53;Puntual
+18;Jabón;;Blanco;10.9;0.0;34.47;10.88;Rechazado;Ninguno;3.16;3.17;Ninguno
+26;Jabón;;Blanco;8.7;0.0;31.94;8.7;Aprobado con Desviación;Idos;3.67;3.67;Puntual
+28;Jabón;;Blanco;7.9;0.0;27.03;8.3;Aprobado;Idos, Manchas;3.42;3.26;Puntual
+29;Jabón;;Blanco;6.9;0.0;22.2;7.22;Aprobado;Idos, Manchas;3.22;3.07;Frecuente
+9;Jabón;;Blanco;29.9;0.0;99.55;30.42;Aprobado con Desviación;Idos, Manchas, Sucio;3.33;3.27;Frecuente
+10;Jabón;;Blanco;30.9;0.0;99.79;30.58;Aprobado con Desviación;Manchas, Sucio;3.23;3.26;Frecuente
+3;Jabón;;Blanco;30.9;0.0;100.63;31.45;Aprobado con Desviación;Idos, Manchas, Sucio;3.26;3.2;Frecuente
+11;Jabón;;Blanco;30.4;0.0;99.45;30.4;Aprobado con Desviación;Idos, Manchas, Huecos;3.27;3.27;Frecuente
+7;Jabón;;Blanco;30.9;0.0;99.57;31.26;Aprobado con Desviación;Idos, Manchas;3.22;3.19;Frecuente
+14;Jabón;;Blanco;21.6;0.0;76.83;21.98;Aprobado con Desviación;Idos, Manchas, Sucio;3.56;3.5;Frecuente
+5;Jabón;;Blanco;27.8;0.0;89.71;27.72;Aprobado con Desviación;Idos, Sucio;3.23;3.24;Puntual
+2;Jabón;;Blanco;30.9;0.0;98.78;30.82;Aprobado con Desviación;Idos, Manchas;3.2;3.21;Frecuente
+6;Jabón;;Blanco;30.9;0.0;100.35;31.16;Aprobado con Desviación;Idos, Manchas;3.25;3.22;Frecuente
+13;Jabón;;Blanco;19.8;0.0;72.86;20.1;Aprobado con Desviación;Manchas;3.68;3.62;Puntual
+20;Jabón;;Blanco;14.0;0.0;49.32;15.32;Aprobado con Desviación;Idos, Manchas;3.52;3.22;Frecuente
+12;Jabón;;Blanco;31.4;0.0;100.18;31.76;Aprobado con Desviación;Idos, Manchas, Sucio;3.19;3.15;Frecuente
+16;Jabón;;Blanco;19.4;0.0;69.86;19.66;Aprobado con Desviación;Idos, Manchas;3.6;3.55;Frecuente
+15;Jabón;;Blanco;24.8;0.0;92.26;25.18;Aprobado con Desviación;Manchas;3.72;3.66;Frecuente
+17;Jabón;;Blanco;19.3;0.0;66.12;19.6;Aprobado con Desviación;Idos, Manchas;3.43;3.37;Frecuente
+8;Jabón;;Blanco;32.48;0.0;114.37;32.8;Aprobado con Desviación;Idos, Manchas, Huecos;3.52;3.49;Frecuente
+1;Jabón;;Blanco;32.8;0.0;116.02;32.62;Aprobado con Desviación;Manchas, Sucio;3.54;3.56;Frecuente
+4;Jabón;;Blanco;30.9;0.0;101.2;31.22;Aprobado con Desviación;Idos, Manchas;3.28;3.24;Frecuente
+27;Jabón;;Blanco;9.4;0.0;33.6;9.44;Aprobado con Desviación;Idos;3.57;3.56;Frecuente
+28;Jabón;;Blanco;11.9;0.0;38.98;12.2;Aprobado con Desviación;Idos;3.28;3.2;Frecuente
+25;Jabón;;Blanco;13.14;0.0;44.14;13.7;Aprobado con Desviación;Idos, Manchas;3.36;3.22;Frecuente
+22;Jabón;;Blanco;13.9;0.0;48.19;14.1;Aprobado con Desviación;Idos, Manchas;3.47;3.42;Frecuente
+21;Jabón;;Blanco;16.9;0.0;60.52;16.7;Aprobado con Desviación;Idos, Manchas;3.58;3.62;Frecuente
+23;Jabón;;Blanco;10.8;0.0;39.41;10.8;Aprobado con Desviación;Idos, Manchas;3.65;3.65;Frecuente
+11;Jabón;;Lila;18.6;0.0;55.68;16.38;Aprobado con Desviación;Idos, Manchas;2.99;3.4;Frecuente
+12;Jabón;;Lila;16.3;0.0;55.43;16.46;Aprobado;Idos;3.4;3.37;Puntual
+10;Jabón;;Lila;19.6;0.0;64.99;19.46;Aprobado;Idos, Manchas;3.32;3.34;Frecuente
+9;Jabón;;Lila;27.3;0.0;90.39;27.08;Rechazado;Idos, Huecos;3.31;3.34;Frecuente
+8;Jabón;;Lila;28.3;0.0;96.38;28.22;Aprobado con Desviación;Idos, Huecos;3.41;3.42;Frecuente
+7;Jabón;;Lila;28.0;0.0;91.95;27.88;Rechazado;Idos, Huecos;3.28;3.3;Frecuente
+5;Jabón;;Lila;27.5;0.0;92.7;27.8;Aprobado;Idos;3.37;3.33;Frecuente
+3;Jabón;;Lila;29.0;0.0;93.37;29.12;Aprobado;Idos, Manchas;3.22;3.21;Frecuente
+4;Jabón;;Lila;28.2;0.0;90.18;27.68;Aprobado;Idos, Manchas, Huecos;3.2;3.26;Frecuente
+6;Jabón;;Lila;27.2;0.0;90.98;27.48;Aprobado;Idos, Manchas;3.34;3.31;Frecuente
+2;Jabón;;Lila;29.8;0.0;102.99;30.14;Aprobado;Idos;3.46;3.42;Frecuente
+1;Jabón;;Lila;30.3;0.0;94.73;30.14;Aprobado;Idos, Manchas;3.13;3.14;Puntual
+1;Jabón;;Negro;9.9;0.0;35.98;10.56;Aprobado;Idos;3.63;3.41;Puntual
+2;Jabón;;Negro;10.6;0.0;34.09;10.48;Aprobado con Desviación;Idos;3.22;3.25;Puntual
+2;Jabón;;Rosado Pastel;13.5;0.0;46.86;13.52;Rechazado;Idos;3.47;3.47;Puntual
+5;Jabón;;Rojo;17.0;0.0;54.87;17.2;Aprobado;Idos;3.23;3.19;Frecuente
+4;Jabón;;Negro;11.2;0.0;40.84;12.4;Aprobado;Idos, Marcas de Agua;3.65;3.29;Puntual
+1;Jabón;;Lavanda;7.8;0.0;25.6;8.06;Aprobado;Ninguno;3.28;3.18;Ninguno
+1;Jabón;;Vinotinto;6.7;0.0;21.98;6.82;Aprobado;Idos;3.28;3.22;Puntual
+1;Jabón;;Verde Militar;29.9;0.0;97.78;31.1;Aprobado con Desviación;Idos, Huecos;3.27;3.14;Frecuente
+5;Jabón;;Negro;9.3;0.0;31.65;9.82;Aprobado;Ninguno;3.4;3.22;Ninguno
+5;Jabón;;Amarillo Neón;29.2;0.0;95.53;29.46;Aprobado;Idos, Manchas;3.27;3.24;Frecuente
+2;Jabón;;Rojo;10.3;0.0;33.6;10.58;Aprobado;Idos, Marcas de Agua;3.26;3.18;Puntual
+1;Jabón;;Rojo;7.3;0.0;25.14;7.98;Aprobado;Idos;3.44;3.15;Puntual
+1;Jabón;;Azul Rey;9.2;0.0;30.87;9.5;Aprobado;Idos;3.36;3.25;Puntual
+3;Jabón;;Negro;9.3;0.0;27.63;8.88;Aprobado;Idos;2.97;3.11;Puntual
+6;Jabón;;Lavanda;20.45;0.0;67.16;20.38;Aprobado con Desviación;Idos, Manchas;3.28;3.3;Frecuente
+11;Jabón;;Negro;17.2;0.0;58.9;18.2;Aprobado;Idos;3.42;3.24;Frecuente
+5;Jabón;;Lavanda;17.2;0.0;58.62;17.48;Aprobado;Ninguno;3.41;3.35;Ninguno
+1;Jabón;;Azul Marino;30.5;0.0;99.48;30.74;Aprobado;Idos;3.26;3.24;Frecuente
+2;Jabón;;Azul Rey;17.0;0.0;57.58;17.2;Aprobado;Idos;3.39;3.35;Frecuente
+3;Jabón;;Rojo;23.4;0.0;77.61;24.14;Aprobado;Idos;3.32;3.21;Frecuente
+3;Jabón;;Aguamarine;14.5;0.0;44.45;14.6;Aprobado;Idos;3.07;3.04;Frecuente
+12;Jabón;;Vinotinto;29.7;0.0;95.53;29.82;Aprobado;Idos, Marcas de Agua;3.22;3.2;Frecuente
+4;Jabón;;Lavanda;16.4;0.0;55.7;16.72;Aprobado;Idos;3.4;3.33;Frecuente
+4;Jabón;;Rojo;13.7;0.0;42.19;14.0;Aprobado;Idos, Manchas;3.08;3.01;Frecuente
+3;Jabón;;Azul Rey;14.49;0.0;48.33;14.7;Aprobado;Idos, Marcas de Agua;3.34;3.29;Frecuente
+2;Jabón;;Aguamarine;11.6;0.0;38.66;11.96;Aprobado;Idos;3.33;3.23;Puntual
+4;Jabón;;Azul Rey;13.1;0.0;44.45;13.32;Aprobado;Idos, Marcas de Agua;3.39;3.34;Frecuente
+3;Jabón;;Lavanda;13.6;0.0;45.83;13.62;Aprobado;Idos;3.37;3.36;Frecuente
+4;Jabón;;Amarillo Neón;22.5;0.0;77.93;22.62;Aprobado;Idos, Manchas;3.46;3.45;Frecuente
+9;Jabón;;Negro;28.0;0.0;94.55;28.46;Aprobado;Idos;3.38;3.32;Puntual
+2;Jabón;;Vinotinto;9.0;0.0;30.8;9.64;Aprobado;Marcas de Agua;3.42;3.2;Puntual
+7;Jabón;;Azul Marino;13.3;0.0;41.75;13.54;Aprobado;Idos;3.14;3.08;Puntual
+2;Jabón;;Verde Militar;31.4;0.0;100.71;31.6;Aprobado;Idos;3.21;3.19;Puntual
+3;Jabón;;Rosado Pastel;23.0;0.0;78.77;23.2;Aprobado con Desviación;Idos;3.42;3.4;Frecuente
+8;Jabón;;Azul Marino;11.8;0.0;38.97;11.78;Aprobado;Idos;3.3;3.31;Puntual
+7;Jabón;;Amarillo Neón;29.65;0.0;92.41;29.78;Aprobado con Desviación;Idos;3.12;3.1;Frecuente
+5;Jabón;;Aguamarine;31.0;0.0;99.38;31.46;Aprobado;Idos;3.21;3.16;Frecuente
+6;Jabón;;Amarillo Neón;26.7;0.0;87.51;26.96;Aprobado;Idos;3.28;3.25;Puntual
+1;Jabón;;Rosado Pastel;30.6;0.0;103.87;31.1;Aprobado;Idos;3.39;3.34;Frecuente
+4;Jabón;;Aguamarine;31.0;0.0;101.97;32.18;Aprobado con Desviación;Idos;3.29;3.17;Frecuente
+8;Jabón;;Amarillo Neón;26.9;0.0;89.05;27.06;Aprobado;Idos;3.31;3.29;Puntual
+7;Jabón;;Vinotinto;29.4;0.0;97.08;29.74;Aprobado;Idos;3.3;3.26;Frecuente
+7;Jabón;;Aguamarine;21.2;0.0;70.49;21.72;Aprobado;Idos;3.33;3.25;Frecuente
+8;Jabón;;Vinotinto;26.4;0.0;86.31;26.82;Aprobado;Idos;3.27;3.22;Puntual
+5;Jabón;;Azul Rey;24.0;0.0;81.43;24.16;Aprobado;Idos, Marcas de Agua;3.39;3.37;Puntual
+6;Jabón;;Aguamarine;31.2;0.0;102.29;31.72;Aprobado;Idos;3.28;3.22;Puntual
+8;Jabón;;Aguamarine;30.3;0.0;96.68;30.62;Aprobado con Desviación;Idos, Marcas de Agua;3.19;3.16;Frecuente
+9;Jabón;;Vinotinto;28.9;0.0;99.99;29.26;Aprobado;Idos;3.46;3.42;Frecuente
+7;Jabón;;Lavanda;23.8;0.0;80.52;24.0;Rechazado;Idos, Marcas de Agua;3.38;3.36;Frecuente
+9;Jabón;;Azul Marino;31.1;0.0;101.64;31.16;Aprobado;Idos, Huecos, Marcas de Agua;3.27;3.26;Puntual
+12;Jabón;;Negro;18.7;0.0;63.67;19.2;Aprobado con Desviación;Idos, Huecos;3.4;3.32;Frecuente
+10;Jabón;;Vinotinto;31.0;0.0;99.63;31.42;Aprobado;Idos, Marcas de Agua;3.21;3.17;Puntual
+1;Jabón;;Gris Claro;26.4;0.0;82.68;25.88;Aprobado con Desviación;Idos, Manchas;3.13;3.19;Frecuente
+6;Jabón;;Rojo;29.8;0.0;93.75;30.0;Aprobado;Idos;3.15;3.13;Frecuente
+10;Jabón;;Lavanda;29.1;0.0;99.87;29.6;Aprobado;Idos;3.43;3.37;Frecuente
+8;Jabón;;Lavanda;28.0;0.0;93.69;28.56;Aprobado;Idos;3.35;3.28;Puntual
+11;Jabón;;Vinotinto;25.8;0.0;81.49;26.2;Aprobado;Idos, Marcas de Agua;3.16;3.11;Puntual
+10;Jabón;;Azul Marino;21.4;0.0;70.12;21.44;Aprobado;Idos;3.28;3.27;Puntual
+6;Jabón;;Vinotinto;30.0;0.0;100.66;30.36;Aprobado;Idos, Huecos;3.36;3.32;Puntual
+9;Jabón;;Lavanda;29.0;0.0;97.14;29.22;Aprobado;Idos;3.35;3.32;Frecuente
+1;Jabón;;Purpura;21.0;0.0;66.08;20.84;Aprobado;Idos;3.15;3.17;Frecuente
+11;Jabón;;Lavanda;24.0;0.0;77.32;23.08;Rechazado;Idos;3.22;3.35;Frecuente
+10;Jabón;;Negro;19.4;0.0;63.76;19.96;Aprobado con Desviación;Idos, Huecos;3.29;3.19;Frecuente
+1;Jabón;;Aguamarine;30.8;0.0;100.26;31.22;Aprobado;Idos;3.26;3.21;Frecuente
+8;Jabón;;Negro;29.5;0.0;99.59;29.62;Aprobado;Marcas de Agua;3.38;3.36;Puntual
+5;Jabón;;Vinotinto;30.1;0.0;100.87;30.38;Aprobado;Idos, Marcas de Agua;3.35;3.32;Puntual
+4;Jabón;;Azul Marino;30.6;0.0;98.58;30.44;Aprobado;Idos;3.22;3.24;Frecuente
+5;Jabón;;Azul Marino;31.5;0.0;100.52;31.56;Aprobado;Idos;3.19;3.19;Puntual
+4;Jabón;;Vinotinto;30.2;0.0;98.19;30.6;Aprobado;Ninguno;3.25;3.21;Ninguno
+3;Jabón;;Amarillo Neón;23.3;0.0;73.02;23.52;Aprobado;Idos, Manchas;3.13;3.1;Frecuente
+2;Jabón;;Azul Marino;28.1;0.0;93.75;28.36;Aprobado;Idos, Marcas de Agua;3.34;3.31;Puntual
+3;Jabón;;Azul Marino;28.2;0.0;92.71;28.52;Aprobado;Idos;3.29;3.25;Puntual
+1;Jabón;;Azul Marino;31.3;0.0;105.47;31.58;Aprobado;Idos;3.37;3.34;Frecuente
+2;Jabón;;Amarillo Neón;29.0;0.0;92.63;29.12;Aprobado;Idos, Manchas;3.19;3.18;Frecuente
+7;Jabón;;Negro;30.2;0.0;90.11;30.64;Aprobado;Ninguno;2.98;2.94;Ninguno
+3;Jabón;;Vinotinto;33.0;0.0;114.57;35.18;Aprobado con Desviación;Idos;3.47;3.26;Puntual
+2;Jabón;;Lavanda;28.7;0.0;93.09;29.36;Aprobado;Idos;3.24;3.17;Frecuente
+6;Jabón;;Negro;31.6;0.0;100.57;34.96;Aprobado;Marcas de Agua;3.18;2.88;Puntual
+1;Jabón;;Amarillo Neón;27.5;0.0;87.12;27.52;Aprobado;Idos;3.17;3.17;Frecuente
+1;Jabón;;Blanco;26.4;0.0;84.78;26.84;Aprobado;Ninguno;3.21;3.16;Ninguno
+3;Jabón;2026-12-05;Lavanda;30.0;0.0;96.93;28.6;Aprobado con Desviación;Idos, Manchas, Empates, Marcas de Agua;3.23;3.39;Frecuente
+1;Jabón;2026-12-05;Purpura;31.0;0.0;99.2;31.28;Aprobado con Desviación;Idos, Manchas;3.2;3.17;Frecuente
+1;Jabón;2026-12-05;Rosado Pastel;31.3;0.0;102.64;31.4;Aprobado con Desviación;Idos, Manchas;3.28;3.27;Frecuente
+2;Jabón;2026-12-05;Rosado Pastel;29.3;0.0;97.96;29.84;Aprobado con Desviación;Idos;3.34;3.28;Frecuente
+2;Jabón;2026-12-05;Aguamarine;29.2;0.0;103.52;29.6;Aprobado;Idos;3.55;3.5;Frecuente
+2;Jabón;2026-12-05;Lavanda;25.0;0.0;81.5;24.6;Aprobado con Desviación;Idos;3.26;3.31;Frecuente
+3;Jabón;2026-12-05;Aguamarine;30.0;0.0;102.61;29.22;Aprobado con Desviación;Idos;3.42;3.51;Puntual
+1;Jabón;2026-12-05;Aguamarine;29.4;0.0;101.48;29.88;Aprobado;Idos;3.45;3.4;Puntual
+2;Jabón;2026-12-05;Azul Marino;29.5;0.0;97.19;30.06;Aprobado;Idos;3.29;3.23;Frecuente
+1;Jabón;2026-12-05;Lavanda;30.0;0.0;100.13;29.38;Aprobado con Desviación;Idos;3.34;3.41;Frecuente
+4;Jabón;2026-12-05;Azul Rey;30.0;0.0;102.05;31.28;Aprobado;Idos;3.4;3.26;Frecuente
+3;Jabón;2026-12-05;Azul Rey;23.8;0.0;81.29;24.58;Aprobado;Idos;3.42;3.31;Frecuente
+1;Jabón;2026-12-05;Azul Rey;29.3;0.0;95.78;29.72;Aprobado;Ninguno;3.27;3.22;Ninguno
+2;Jabón;2026-12-05;Azul Rey;29.6;0.0;97.33;31.12;Aprobado;Idos, Manchas;3.29;3.13;Puntual
+1;Jabón;2026-12-05;Azul Marino;28.9;0.0;96.17;29.36;Aprobado;Idos;3.33;3.28;Frecuente
+1;Dry Economico;2025-03-09;Blanco;23.8;0.0;128.95;23.15;Aprobado con Desviación;Ninguno;5.42;5.57;Ninguno
+1;Universal;;Habano (Kakhi);0.0;101.0;99.05;19.9;Aprobado;Idos;5.08;4.98;Frecuente
+2;Universal;;Habano (Kakhi);0.0;100.2;97.23;20.15;Aprobado;Idos;4.97;4.83;Puntual
+1;Universal;;Verde Marino;0.0;102.9;98.9;21.25;Aprobado;Idos;4.84;4.65;Puntual
+2;Universal;;Verde Marino;0.0;56.0;54.01;21.25;Aprobado;Idos;2.64;2.54;Puntual
+3;Universal;;Verde Marino;0.0;43.3;41.4;8.9;Aprobado;Manchas;4.87;4.65;Frecuente
+1;Universal;;Rojo;0.0;89.6;85.07;18.1;Aprobado;Ninguno;4.95;4.7;Ninguno
+2;Universal;;Rojo;0.0;78.6;74.86;15.45;Aprobado;Ninguno;5.09;4.85;Ninguno
+3;Universal;;Rojo;4.95;0.0;22.17;4.9;Aprobado;Ninguno;4.48;4.52;Ninguno
+4;Universal;;Rojo;2.2;0.0;9.97;2.1;Aprobado;Ninguno;4.53;4.75;Ninguno
+1;Universal;;Verde Pino;0.0;73.6;70.98;15.1;Aprobado;Ninguno;4.87;4.7;Ninguno
+2;Universal;;Verde Pino;0.0;49.6;46.76;10.1;Aprobado;Ninguno;4.91;4.63;Ninguno
+3;Universal;;Verde Pino;0.0;26.0;24.91;5.4;Aprobado;Ninguno;4.81;4.61;Ninguno
+4;Universal;;Verde Pino;0.0;50.4;48.74;10.4;Aprobado;Ninguno;4.85;4.69;Ninguno
+1;Universal;;Verde Pizarra;0.0;99.6;96.93;20.3;Aprobado;Idos, Manchas;4.91;4.77;Puntual
+2;Universal;;Verde Pizarra;0.0;100.8;98.18;19.7;Aprobado;Ninguno;5.12;4.98;Ninguno
+11;Universal;2025-09-12;Blanco;0.0;79.3;75.16;15.6;Aprobado;Idos;5.08;4.82;Puntual
+9;Universal;2025-09-12;Blanco;0.0;99.8;95.46;20.1;Aprobado;Idos, Manchas;4.97;4.75;Frecuente
+2;Universal;2025-09-12;Blanco;0.0;99.8;94.77;20.45;Aprobado;Idos;4.88;4.63;Frecuente
+10;Universal;2025-09-12;Blanco;0.0;67.3;65.78;13.05;Aprobado;Manchas;5.16;5.04;Frecuente
+8;Universal;2025-09-12;Blanco;0.0;41.1;37.07;8.1;Aprobado;Manchas;5.07;4.58;Frecuente
+7;Universal;2025-09-12;Blanco;0.0;105.7;97.97;21.2;Aprobado;Ninguno;4.99;4.62;Ninguno
+4;Universal;2025-09-12;Blanco;0.0;100.9;98.98;20.6;Aprobado;Ninguno;4.9;4.8;Ninguno
+3;Universal;2025-09-12;Blanco;0.0;106.3;106.28;22.15;Aprobado;Idos;4.8;4.8;Puntual
+1;Universal;2025-09-12;Blanco;0.0;100.2;96.8;20.0;Aprobado;Idos, Sucio;5.01;4.84;Puntual
+5;Universal;2025-09-12;Blanco;0.0;99.8;94.57;19.65;Aprobado;Idos;5.08;4.81;Puntual
+1;Universal;2025-09-12;Marrón;0.0;51.2;48.91;10.85;Aprobado;Ninguno;4.72;4.51;Ninguno
+2;Universal;2025-09-12;Verde Botella;10.8;0.0;46.79;10.4;Aprobado;Ninguno;4.33;4.5;Ninguno
+1;Universal;2025-09-12;Verde Botella;0.0;40.0;37.3;8.26;Aprobado;Ninguno;4.84;4.52;Ninguno
+6;Universal;2025-10-12;Blanco;0.0;99.8;94.81;20.55;Aprobado;Ninguno;4.86;4.61;Ninguno
+1;Texflex;2025-04-07;Negro;15.16;0.0;47.31;14.9;Aprobado;Marcas de Agua;3.12;3.18;Frecuente
+2;Texflex;2025-04-07;Negro;15.44;0.0;48.3;15.25;Aprobado;Ninguno;3.13;3.17;Ninguno
+3;Texflex;2025-04-07;Negro;15.42;0.0;48.37;15.2;Aprobado;Ninguno;3.14;3.18;Ninguno
+1;Texflex;2025-04-07;Azul Marino;18.9;0.0;57.17;18.6;Aprobado;Ninguno;3.02;3.07;Ninguno
+1;Texflex;2025-04-07;Blanco;18.94;0.0;55.13;18.75;Aprobado;Ninguno;2.91;2.94;Ninguno
+2;Texflex;2025-04-07;Blanco;18.76;0.0;57.39;18.6;Aprobado;Ninguno;3.06;3.09;Ninguno
+1;Texflex;2025-04-07;Vinotinto;15.02;0.0;49.07;14.9;Aprobado;Ninguno;3.27;3.29;Ninguno
+2;Texflex;2025-04-07;Vinotinto;15.04;0.0;49.05;14.9;Aprobado;Ninguno;3.26;3.29;Ninguno
+1;Texflex;;Blanco;18.64;0.0;127.0;18.6;Aprobado;Ninguno;6.81;6.83;Ninguno
+2;Texflex;;Negro;15.3;0.0;48.25;15.2;Aprobado;Marcas de Agua;3.15;3.17;Frecuente
+1;Tulum;;Rojo;8.0;0.0;21.51;8.25;Aprobado;Ninguno;2.69;2.61;Ninguno
+2;Tulum;;Rojo;7.75;0.0;21.65;8.1;Aprobado;Ninguno;2.79;2.67;Ninguno
+3;Tulum;;Rojo;19.25;0.0;51.31;19.9;Aprobado;Ninguno;2.67;2.58;Ninguno
+1;Tulum;;Verde Lago;8.8;0.0;25.44;8.95;Aprobado;Ninguno;2.89;2.84;Ninguno
+2;Tulum;;Verde Lago;18.45;0.0;55.88;19.2;Aprobado;Ninguno;3.03;2.91;Ninguno
+3;Tulum;;Verde Lago;7.75;0.0;22.3;7.8;Aprobado;Ninguno;2.88;2.86;Ninguno
+1;Tulum;;Azul Marino;11.95;0.0;31.9;12.2;Aprobado;Ninguno;2.67;2.61;Ninguno
+2;Tulum;;Azul Marino;18.95;0.0;51.68;23.95;Aprobado;Ninguno;2.73;2.16;Ninguno
+3;Tulum;;Azul Marino;19.25;0.0;53.5;19.9;Aprobado;Ninguno;2.78;2.69;Ninguno
+4;Tulum;;Azul Marino;19.65;0.0;52.34;19.95;Aprobado;Ninguno;2.66;2.62;Ninguno
+1;Tulum;;Gris;13.65;0.0;0.0;14.15;Aprobado;Ninguno;0.0;0.0;Ninguno
+2;Tulum;;Gris;19.15;0.0;53.53;18.95;Aprobado;Ninguno;2.8;2.82;Ninguno
+3;Tulum;;Gris;19.15;0.0;51.93;18.95;Aprobado;Ninguno;2.71;2.74;Ninguno
+4;Tulum;;Gris;18.25;0.0;50.51;18.1;Aprobado;Ninguno;2.77;2.79;Ninguno
+3;Tulum;;Verde Botella;8.15;0.0;22.3;8.05;Aprobado;Ninguno;2.74;2.77;Ninguno
+3;Tulum rib;;Verde Botella;3.0;0.0;6.28;2.95;Aprobado;Ninguno;2.09;2.13;Ninguno
+3;Tulum;;Azul Marino;7.9;0.0;23.15;8.95;Aprobado;Ninguno;2.93;2.59;Ninguno
+1;Tulum rib;;Azul Marino;4.2;0.0;8.75;4.05;Aprobado;Ninguno;2.08;2.16;Ninguno
+1;Tulum;2025-07-11;Gris;18.9;0.0;49.35;18.1;Aprobado;Ninguno;2.61;2.73;Ninguno
+1;Tulum rib;2025-07-11;Gris;3.6;0.0;7.09;3.6;Aprobado;Ninguno;1.97;1.97;Ninguno
+2;Tulum;2025-10-11;Gris;18.7;0.0;51.55;19.1;Aprobado;Ninguno;2.76;2.7;Ninguno
+3;Tulum;2025-10-11;Gris;8.7;0.0;23.44;8.95;Aprobado;Ninguno;2.69;2.62;Ninguno
+1;Tulum;2025-10-11;Verde Botella;18.7;0.0;55.73;19.0;Aprobado;Ninguno;2.98;2.93;Ninguno
+2;Tulum;2025-10-11;Verde Botella;10.85;0.0;31.87;11.1;Aprobado;Ninguno;2.94;2.87;Ninguno
+1;Tulum;2025-10-11;Cereza;19.2;0.0;51.91;19.75;Aprobado;Ninguno;2.7;2.63;Ninguno
+2;Tulum;2025-10-11;Cereza;8.7;0.0;29.72;11.1;Aprobado;Ninguno;3.42;2.68;Ninguno
+1;Tulum;2025-10-11;Azul Marino;19.15;0.0;56.96;19.6;Aprobado;Ninguno;2.97;2.91;Ninguno
+2;Tulum;2025-10-11;Azul Marino;18.75;0.0;57.09;19.1;Aprobado;Ninguno;3.04;2.99;Ninguno
+3;Tulum;2025-10-11;Azul Marino;7.9;0.0;23.15;8.95;Aprobado;Ninguno;2.93;2.59;Ninguno
+4;Tulum;2025-10-11;Azul Marino;6.2;0.0;18.91;6.55;Aprobado;Ninguno;3.05;2.89;Ninguno
+1;Tulum rib;2025-10-11;Cereza;2.4;0.0;4.88;2.6;Aprobado;Ninguno;2.03;1.88;Ninguno
+2;Tulum;2025-12-11;Verde Botella;10.84;0.0;29.28;11.04;Aprobado;Ninguno;2.7;2.65;Ninguno
+1;Tulum;2025-12-11;Verde Botella;18.85;0.0;51.12;19.0;Aprobado;Ninguno;2.71;2.69;Ninguno
+1;Tulum rib;2025-12-11;Verde Botella;2.39;0.0;5.33;2.75;Aprobado;Ninguno;2.23;1.94;Ninguno
+1;Tulum;2025-12-11;Cereza;9.3;0.0;26.16;9.4;Aprobado;Ninguno;2.81;2.78;Ninguno
+2;Tulum;2025-12-11;Cereza;9.0;0.0;24.87;9.2;Aprobado;Ninguno;2.76;2.7;Ninguno
+1;Tulum rib;2025-12-11;Cereza;1.53;0.0;3.76;1.75;Aprobado;Ninguno;2.46;2.15;Ninguno
+1;Tulum;2025-12-11;Gris;16.26;0.0;49.81;16.05;Aprobado;Huecos;3.06;3.1;Puntual
+2;Tulum;2025-12-11;Gris;11.0;0.0;32.84;10.35;Aprobado;Ninguno;2.99;3.17;Ninguno
+3;Tulum;2025-12-11;Gris;9.75;0.0;29.51;10.1;Aprobado;Ninguno;3.03;2.92;Ninguno
+4;Tulum;2025-12-11;Gris;7.6;0.0;24.29;7.6;Aprobado;Ninguno;3.2;3.2;Ninguno
+1;Tulum rib;2025-12-11;Gris;3.59;0.0;7.97;3.35;Aprobado;Ninguno;2.22;2.38;Ninguno
+1;Tulum;2025-12-11;Azul Marino;18.45;0.0;54.19;19.0;Aprobado;Ninguno;2.94;2.85;Ninguno
+2;Tulum;2025-12-11;Azul Marino;18.9;0.0;51.0;19.45;Aprobado;Ninguno;2.7;2.62;Ninguno
+3;Tulum;2025-12-11;Azul Marino;18.7;0.0;53.67;18.8;Aprobado;Ninguno;2.87;2.85;Ninguno
+1;Tulum rib;2025-12-11;Azul Marino;4.49;0.0;8.14;4.3;Aprobado;Ninguno;1.81;1.89;Ninguno
+1;Novaktex Repel;2025-12-08;Gris;0.0;100.0;96.09;20.35;Aprobado;Ninguno;4.91;4.72;Ninguno
+2;Novaktex Repel;2025-12-08;Gris;0.0;160.0;153.31;32.15;Aprobado con Desviación;Idos;4.98;4.77;Puntual
+3;Novaktex Repel;2025-12-08;Gris;0.0;153.14;160.0;32.2;Aprobado con Desviación;Idos;4.76;4.97;Frecuente
+1;Novaktex Repel;2025-12-08;Negro;0.0;160.0;161.77;32.4;Aprobado con Desviación;Idos, Huecos;4.94;4.99;Frecuente
+2;Novaktex Repel;2025-12-08;Negro;0.0;130.0;122.91;25.7;Aprobado con Desviación;Idos;5.06;4.78;Frecuente
+3;Novaktex Repel;2025-12-08;Negro;0.0;160.0;150.93;31.8;Aprobado con Desviación;Idos, Manchas;5.03;4.75;Puntual
+4;Novaktex Repel;2025-12-08;Negro;0.0;53.0;48.11;10.45;Aprobado con Desviación;Idos;5.07;4.6;Frecuente
+1;Novaktex Repel;2025-12-08;Kaki;0.0;114.0;105.59;23.05;Aprobado con Desviación;Idos, Manchas, Huecos;4.95;4.58;Frecuente
+2;Novaktex Repel;2025-12-08;Kaki;0.0;88.0;81.92;17.35;Aprobado con Desviación;Idos;5.07;4.72;Puntual
+3;Novaktex Repel;2025-12-08;Kaki;0.0;81.0;78.69;16.85;Aprobado con Desviación;Idos, Manchas;4.81;4.67;Frecuente
+4;Novaktex Repel;2025-12-08;Kaki;0.0;69.0;64.48;14.0;Aprobado con Desviación;Idos;4.93;4.61;Frecuente
+1;Novaktex Repel;2025-12-08;Azul Marino;0.0;149.0;142.04;31.0;Aprobado con Desviación;Idos;4.81;4.58;Puntual
+2;Novaktex Repel;2025-12-08;Azul Marino;0.0;53.0;50.54;10.9;Aprobado;Ninguno;4.86;4.64;Ninguno
+1;Novaktex Repel;;Verde Militar;0.0;118.0;112.37;24.85;Aprobado con Desviación;Idos;4.75;4.52;Frecuente
+2;Novaktex Repel;2025-12-08;Verde Militar;0.0;82.0;76.23;16.25;Aprobado con Desviación;Idos;5.05;4.69;Puntual
+1;Novaktex Repel;2025-07-11;Kaki;0.0;137.42;146.0;30.45;Aprobado;Idos, Sucio;4.51;4.79;Puntual
+2;Novaktex Repel;2025-07-11;Kaki;0.0;114.26;123.0;24.5;Aprobado;Idos;4.66;5.02;Puntual
+3;Novaktex Repel;2025-10-11;Kaki;0.0;81.57;89.0;18.8;Aprobado;Idos;4.34;4.73;Puntual
+1;Novaktex Repel;2025-10-11;Verde Militar;0.0;143.19;150.0;29.9;Aprobado;Ninguno;4.79;5.02;Ninguno
+2;Novaktex Repel;2025-10-11;Verde Militar;0.0;138.73;150.0;31.3;Aprobado;Idos;4.43;4.79;Puntual
+1;Novaktex Repel;2025-10-11;Negro;0.0;95.39;97.0;20.1;Aprobado;Idos, Huecos;4.75;4.83;Frecuente
+2;Novaktex Repel;2025-10-11;Negro;0.0;132.86;145.0;29.05;Aprobado;Idos;4.57;4.99;Puntual
+3;Novaktex Repel;2025-10-11;Negro;0.0;73.56;79.0;16.05;Aprobado;Ninguno;4.58;4.92;Ninguno
+4;Novaktex Repel;2025-10-11;Negro;0.0;69.85;76.0;15.25;Aprobado;Ninguno;4.58;4.98;Ninguno
+5;Novaktex Repel;2025-10-11;Negro;0.0;53.54;57.0;11.7;Aprobado;Idos;4.58;4.87;Puntual
+6;Novaktex Repel;2025-10-11;Negro;0.0;28.59;33.0;6.35;Aprobado;Ninguno;4.5;5.2;Ninguno
+1;Novaktex Repel;2025-10-11;Azul Marino;0.0;137.65;152.0;30.7;Aprobado;Ninguno;4.48;4.95;Ninguno
+2;Novaktex Repel;2025-10-11;Azul Marino;0.0;116.55;130.0;26.15;Aprobado;Ninguno;4.46;4.97;Ninguno
+3;Novaktex Repel;2025-10-11;Azul Marino;0.0;21.4;22.23;4.95;Aprobado;Ninguno;4.32;4.49;Ninguno
+1;Novaktex Repel;2025-10-11;Gris Oscuro;0.0;62.26;64.0;13.5;Aprobado;Ninguno;4.61;4.74;Ninguno
+2;Novaktex Repel;2025-10-11;Gris Oscuro;0.0;79.03;82.0;17.4;Aprobado;Idos;4.54;4.71;Puntual
+3;Novaktex Repel;2025-10-11;Gris Oscuro;0.0;51.84;54.0;11.3;Aprobado;Idos;4.59;4.78;Puntual
+4;Novaktex Repel;2025-10-11;Gris Oscuro;0.0;44.15;46.0;9.75;Aprobado;Ninguno;4.53;4.72;Ninguno
+5;Novaktex Repel;2025-10-11;Gris Oscuro;0.0;39.5;42.0;8.9;Aprobado;Idos;4.44;4.72;Puntual
+6;Novaktex Repel;2025-10-11;Gris Oscuro;0.0;40.26;42.0;8.8;Aprobado;Idos;4.58;4.77;Puntual
+7;Novaktex Repel;2025-10-11;Gris Oscuro;0.0;46.6;49.0;9.9;Aprobado;Ninguno;4.71;4.95;Ninguno
+8;Novaktex Repel;2025-10-11;Gris Oscuro;0.0;17.39;21.0;4.45;Aprobado;Idos;3.91;4.72;Puntual
+1;Novaktex Repel;2025-10-11;Gris Claro;0.0;94.51;99.02;19.45;Aprobado;Idos, Huecos;4.86;5.09;Puntual
+2;Novaktex Repel;2025-10-11;Gris Claro;0.0;62.52;68.49;13.3;Aprobado;Ninguno;4.7;5.15;Ninguno
+3;Novaktex Repel;2025-10-11;Gris Claro;0.0;54.63;59.31;11.4;Aprobado;Ninguno;4.79;5.2;Ninguno
+4;Novaktex Repel;2025-10-11;Gris Claro;0.0;54.38;69.5;13.9;Aprobado;Ninguno;3.91;5.0;Ninguno
+5;Novaktex Repel;2025-10-11;Gris Claro;0.0;54.92;58.25;11.45;Aprobado;Ninguno;4.8;5.09;Ninguno
+6;Novaktex Repel;2025-10-11;Gris Claro;0.0;40.01;46.0;9.4;Aprobado;Ninguno;4.26;4.89;Ninguno
+7;Novaktex Repel;2025-10-11;Gris Claro;0.0;50.93;54.81;10.4;Aprobado;Ninguno;4.9;5.27;Ninguno
+8;Novaktex Repel;2025-10-11;Gris Claro;0.0;21.39;22.5;4.6;Aprobado;Ninguno;4.65;4.89;Ninguno
+1;Novaktex Repel;2025-10-11;Kaki;0.0;139.89;150.0;30.75;Aprobado;Ninguno;4.55;4.88;Ninguno
+2;Novaktex Repel;2025-10-11;Kaki;0.0;139.8;150.0;30.85;Aprobado;Ninguno;4.53;4.86;Ninguno
+3;Novaktex Repel;2025-10-11;Kaki;0.0;79.52;85.0;16.85;Aprobado;Idos;4.72;5.04;Puntual
+4;Novaktex Repel;2025-10-11;Kaki;0.0;55.02;60.0;11.7;Aprobado;Ninguno;4.7;5.13;Ninguno
+5;Novaktex Repel;2025-10-11;Kaki;0.0;35.8;37.0;7.75;Aprobado;Ninguno;4.62;4.77;Ninguno
+6;Novaktex Repel;2025-10-11;Kaki;0.0;33.0;35.0;7.3;Aprobado;Idos;4.52;4.79;Puntual
+1;Novaktex Repel;2025-10-11;Verde Militar;0.0;0.0;150.0;0.0;Aprobado;Ninguno;0.0;0.0;Ninguno
+1;Novaktex Repel;2025-10-11;Negro;0.0;150.0;141.22;30.35;Aprobado;Ninguno;4.94;4.65;Ninguno
+2;Novaktex Repel;2025-10-11;Negro;0.0;86.0;82.25;18.4;Aprobado;Ninguno;4.67;4.47;Ninguno
+3;Novaktex Repel;2025-10-11;Negro;0.0;91.0;81.45;18.5;Aprobado;Ninguno;4.92;4.4;Ninguno
+4;Novaktex Repel;2025-10-11;Negro;0.0;67.0;62.26;13.35;Aprobado;Ninguno;5.02;4.66;Ninguno
+5;Novaktex Repel;2025-11-11;Negro;0.0;67.0;59.42;14.75;Aprobado;Ninguno;4.54;4.03;Ninguno
+6;Novaktex Repel;2025-11-11;Negro;0.0;49.0;46.8;10.05;Aprobado;Ninguno;4.88;4.66;Ninguno
+7;Novaktex Repel;2025-11-11;Negro;0.0;36.0;33.54;7.9;Aprobado;Ninguno;4.56;4.25;Ninguno
+8;Novaktex Repel;2025-11-11;Negro;0.0;38.0;36.78;8.0;Aprobado;Ninguno;4.75;4.6;Ninguno
+9;Novaktex Repel;2025-11-11;Negro;0.0;29.0;26.0;6.2;Aprobado;Ninguno;4.68;4.19;Ninguno
+1;Novaktex Repel;2025-11-11;Gris Oscuro;0.0;27.0;26.12;5.8;Aprobado;Ninguno;4.66;4.5;Ninguno
+2;Novaktex Repel;2025-11-11;Gris Oscuro;0.0;80.0;70.4;16.6;Aprobado con Desviación;Idos;4.82;4.24;Puntual
+1;Novaktex Repel;2025-11-11;Azul Marino;0.0;105.0;98.22;21.15;Aprobado;Ninguno;4.96;4.64;Ninguno
+3;Novaktex Repel;2025-11-11;Azul Marino;0.0;80.0;75.33;16.01;Aprobado;Ninguno;5.0;4.71;Ninguno
+1;Novaktex Repel;2025-10-12;Gris Oscuro;0.0;68.0;64.34;13.8;Aprobado;Idos;4.93;4.66;Puntual
+2;Novaktex Repel;2025-10-12;Gris Oscuro;0.0;150.0;119.55;26.85;Aprobado;Idos;5.59;4.45;Puntual
+1;Novaktex Repel;2025-10-12;Verde Militar;0.0;105.0;99.77;21.7;Aprobado;Idos;4.84;4.6;Puntual
+1;Novaktex Repel;2025-10-12;Azul Marino;0.0;109.0;98.81;22.9;Aprobado;Idos;4.76;4.31;Puntual
+1;Novaktex Repel;2025-10-12;Negro;0.0;160.0;141.76;31.35;Aprobado;Empates;5.1;4.52;Puntual
+2;Novaktex Repel;2025-10-12;Negro;0.0;52.0;46.22;10.15;Aprobado;Ninguno;5.12;4.55;Ninguno
+3;Novaktex Repel;2025-10-12;Negro;0.0;39.0;36.79;8.1;Aprobado;Idos;4.81;4.54;Puntual
+1;Novaktex Repel;2025-10-12;Kaki;0.0;0.0;93.93;21.5;Aprobado;Idos;0.0;4.37;Puntual
+1;Novak Repel;;Negro;0.0;105.0;99.26;21.4;Aprobado;Ninguno;4.91;4.64;Ninguno
+1;Novak Repel;;Verde Militar;0.0;56.0;52.11;11.67;Aprobado;Ninguno;4.8;4.47;Ninguno
+1;Novak Repel;;Azul Marino;0.0;100.0;97.61;25.4;Aprobado con Desviación;Idos;3.94;3.84;Puntual
+1;Novak Repel;;Gris;0.0;100.0;93.69;20.0;Aprobado con Desviación;Manchas;5.0;4.68;Puntual
+1;Novak Repel;;Blanco;0.0;59.0;55.26;11.7;Aprobado con Desviación;Idos;5.04;4.72;Frecuente
+1;Novak Repel;;Blanco;0.0;100.0;96.69;21.65;Aprobado;Ninguno;4.62;4.47;Ninguno
+1;Novak Repel;2025-09-12;Negro;0.0;40.0;37.75;8.55;Aprobado;Ninguno;4.68;4.42;Ninguno
+1;Novak Repel;2025-09-12;Azul Marino;0.0;40.0;38.59;8.4;Aprobado;Ninguno;4.76;4.59;Ninguno
+1;Novak Repel;2025-09-12;Gris;0.0;40.0;39.84;9.05;Aprobado;Ninguno;4.42;4.4;Ninguno
+1;Novak Repel;2025-09-12;Blanco;0.0;40.0;39.43;9.15;Aprobado;Ninguno;4.37;4.31;Ninguno
+1;Mesh Sport;;Negro;20.08;0.0;69.22;19.95;Aprobado;Idos, Huecos, Marcas de Agua;3.45;3.47;Puntual
+2;Mesh Sport;;Negro;19.84;0.0;67.3;19.6;Aprobado;Ninguno;3.39;3.43;Ninguno
+3;Mesh Sport;;Negro;20.12;0.0;72.0;20.1;Aprobado;Idos, Huecos;3.58;3.58;Puntual
+4;Mesh Sport;;Negro;20.18;0.0;70.57;20.2;Aprobado;Ninguno;3.5;3.49;Ninguno
+5;Mesh Sport;;Negro;26.06;0.0;69.96;20.1;Aprobado;Huecos;2.68;3.48;Puntual
+14;Green Sport;;True Blue;20.8;53.0;51.6;21.06;Aprobado;Marcas de Agua;2.52;2.45;Puntual
+5;Green Sport;;Derejo;15.0;0.0;37.5;15.2;Aprobado;Marcas de Agua;2.5;2.47;Puntual
+13;Green Sport;;True Blue;21.6;55.0;55.22;21.96;Aprobado;Marcas de Agua;2.5;2.51;Puntual
+15;Green Sport;;True Blue;21.0;54.0;50.54;21.6;Aprobado;Ninguno;2.5;2.34;Ninguno
+12;Green Sport;;True Blue;21.2;54.0;53.03;23.2;Aprobado;Marcas de Agua;2.33;2.29;Puntual
+8;Green Sport;;True Blue;21.3;55.0;51.53;21.5;Aprobado;Marcas de Agua;2.56;2.4;Puntual
+11;Green Sport;;True Blue;21.0;54.0;50.33;20.64;Aprobado;Marcas de Agua;2.62;2.44;Puntual
+9;Green Sport;;True Blue;20.5;52.0;50.29;20.7;Aprobado;Marcas de Agua;2.51;2.43;Puntual
+10;Green Sport;;True Blue;21.2;54.0;53.1;21.42;Aprobado;Ninguno;2.52;2.48;Ninguno
+7;Green Sport;;True Blue;21.2;54.0;49.5;21.44;Aprobado;Marcas de Agua;2.52;2.31;Puntual
+6;Green Sport;;True Blue;21.39;55.0;51.13;29.58;Aprobado;Marcas de Agua;1.86;1.73;Puntual
+9;Green Sport;;Negro;21.6;55.0;56.32;22.02;Aprobado;Huecos;2.5;2.56;Puntual
+4;Green Sport;;True Blue;21.1;54.0;52.0;21.48;Aprobado;Huecos, Marcas de Agua;2.51;2.42;Puntual
+10;Green Sport;;Negro;21.6;55.0;55.61;21.8;Aprobado;Idos;2.52;2.55;Puntual
+8;Green Sport;;Negro;21.6;54.0;55.96;21.54;Aprobado;Ninguno;2.51;2.6;Ninguno
+7;Green Sport;;Negro;21.6;55.0;54.92;21.76;Aprobado;Ninguno;2.53;2.52;Ninguno
+5;Green Sport;;True Blue;21.0;54.0;52.23;21.24;Aprobado;Marcas de Agua;2.54;2.46;Puntual
+1;Green Sport;;True Blue;20.7;53.0;50.47;21.2;Aprobado;Huecos;2.5;2.38;Puntual
+6;Green Sport;;Negro;20.5;52.0;51.0;20.8;Aprobado;Marcas de Agua;2.5;2.45;Puntual
+3;Green Sport;;True Blue;20.9;54.0;51.7;21.24;Aprobado;Ninguno;2.54;2.43;Ninguno
+2;Green Sport;;True Blue;20.9;54.0;51.53;21.26;Aprobado;Ninguno;2.54;2.42;Ninguno
+2;Green Sport;;Negro;20.7;53.0;53.89;20.98;Aprobado;Ninguno;2.53;2.57;Ninguno
+4;Green Sport;;Negro;26.4;52.0;53.3;21.64;Aprobado;Ninguno;2.4;2.46;Ninguno
+3;Green Sport;;Negro;21.0;54.0;52.33;21.34;Aprobado;Ninguno;2.53;2.45;Ninguno
+5;Green Sport;;Negro;21.62;55.0;53.89;21.86;Aprobado;Huecos;2.52;2.47;Puntual
+1;Green Sport;;Negro;22.0;57.0;56.19;22.46;Aprobado;Ninguno;2.54;2.5;Ninguno
+3;Green Sport;;Derejo;24.4;62.0;60.0;24.6;Aprobado;Manchas;2.52;2.44;Puntual
+4;Green Sport;;Derejo;24.4;62.0;61.18;24.66;Aprobado;Marcas de Agua;2.51;2.48;Puntual
+2;Green Sport;;Derejo;24.4;62.0;59.64;24.62;Aprobado;Marcas de Agua;2.52;2.42;Puntual
+1;Green Sport;;Derejo;24.3;62.0;56.1;24.56;Aprobado;Ninguno;2.52;2.28;Ninguno
+10;Green Sport;;Negro;21.3;55.0;55.45;21.56;Aprobado;Idos;2.55;2.57;Frecuente
+11;Green Sport;;Negro;20.9;54.0;54.33;21.2;Aprobado;Idos;2.55;2.56;Frecuente
+12;Green Sport;;Negro;19.3;49.0;49.95;19.56;Aprobado;Idos;2.51;2.55;Puntual
+13;Green Sport;;Negro;21.1;54.0;54.73;21.36;Aprobado;Idos;2.53;2.56;Puntual
+8;Green Sport;;Negro;20.0;51.0;52.34;20.26;Aprobado;Marcas de Agua;2.52;2.58;Puntual
+7;Green Sport;;Negro;21.3;55.0;55.01;21.54;Aprobado;Ninguno;2.55;2.55;Ninguno
+9;Green Sport;;Negro;20.9;54.0;53.96;21.18;Aprobado;Ninguno;2.55;2.55;Ninguno
+6;Green Sport;;Negro;21.7;56.0;55.33;22.0;Aprobado;Ninguno;2.55;2.52;Ninguno
+2;Green Sport;;Negro;21.7;56.0;56.2;21.96;Aprobado;Ninguno;2.55;2.56;Ninguno
+1;Green Sport;;Negro;21.5;55.0;55.18;21.76;Aprobado;Marcas de Agua;2.53;2.54;Puntual
+5;Green Sport;;Negro;21.5;55.0;55.17;21.58;Aprobado;Ninguno;2.55;2.56;Ninguno
+4;Green Sport;;Negro;0.0;0.0;70.5;27.56;Aprobado;Marcas de Agua;0.0;2.56;Puntual
+3;Green Sport;;Negro;21.5;0.0;50.82;19.98;Aprobado;Ninguno;2.36;2.54;Ninguno
+1;Fitnes 28;2025-11-09;Blanco;6.11;0.0;27.67;5.65;Aprobado;Ninguno;4.53;4.9;Ninguno
+2;Fitnes 28;2025-11-09;Blanco;9.58;0.0;40.85;9.0;Aprobado;Ninguno;4.26;4.54;Ninguno
+3;Fitnes 28;2025-11-09;Blanco;10.28;0.0;44.23;10.2;Aprobado;Ninguno;4.3;4.34;Ninguno
+4;Fitnes 28;2025-11-09;Blanco;10.86;0.0;48.22;10.65;Aprobado;Ninguno;4.44;4.53;Ninguno
+5;Fitnes 28;2025-11-09;Blanco;10.68;0.0;45.36;10.05;Aprobado;Ninguno;4.25;4.51;Ninguno
+6;Fitnes 28;2025-11-09;Blanco;9.64;0.0;43.48;8.55;Aprobado con Desviación;Ninguno;4.51;5.09;Ninguno
+7;Fitnes 28;2025-11-09;Blanco;10.94;0.0;47.18;10.4;Aprobado;Ninguno;4.31;4.54;Ninguno
+8;Fitnes 28;2025-11-09;Blanco;10.22;0.0;46.06;10.1;Aprobado con Desviación;Ninguno;4.51;4.56;Ninguno
+9;Fitnes 28;2025-11-09;Blanco;10.94;0.0;54.06;10.75;Aprobado con Desviación;Huecos;4.94;5.03;Puntual
+1;Fitnes 28;;Azul Rey;11.06;0.0;54.2;11.0;Aprobado con Desviación;Idos, Manchas, Marcas de Agua;4.9;4.93;Frecuente
+2;Fitnes 28;;Azul Rey;11.1;0.0;53.63;10.9;Aprobado con Desviación;Idos, Marcas de Agua;4.83;4.92;Frecuente
+3;Fitnes 28;;Azul Rey;10.92;0.0;52.81;10.8;Aprobado con Desviación;Ninguno;4.84;4.89;Ninguno
+4;Fitnes 28;;Azul Rey;7.2;0.0;34.72;7.15;Aprobado con Desviación;Idos;4.82;4.86;Puntual
+5;Fitnes 28;2025-11-09;Blanco;10.68;0.0;45.36;10.05;Aprobado;Ninguno;4.25;4.51;Ninguno
+1;Fitnes 28;;Vinotinto;11.1;0.0;52.98;10.95;Aprobado con Desviación;Idos, Marcas de Agua;4.77;4.84;Puntual
+2;Fitnes 28;;Vinotinto;11.2;0.0;53.87;11.1;Aprobado con Desviación;Idos;4.81;4.85;Frecuente
+3;Fitnes 28;;Vinotinto;10.22;0.0;51.85;10.1;Aprobado con Desviación;Marcas de Agua;5.07;5.13;Frecuente
+4;Fitnes 28;;Vinotinto;11.16;0.0;54.19;11.05;Aprobado con Desviación;Marcas de Agua;4.86;4.9;Puntual
+5;Fitnes 28;;Vinotinto;6.68;0.0;31.22;6.6;Aprobado con Desviación;Marcas de Agua;4.67;4.73;Puntual
+1;Fitnes 28;;Coral;10.82;0.0;53.13;10.75;Aprobado;Ninguno;4.91;4.94;Ninguno
+2;Fitnes 28;;Coral;11.26;0.0;56.1;11.2;Aprobado;Ninguno;4.98;5.01;Ninguno
+3;Fitnes 28;;Coral;11.44;0.0;55.94;11.35;Aprobado;Ninguno;4.89;4.93;Ninguno
+4;Fitnes 28;;Coral;11.3;0.0;55.69;11.25;Aprobado;Ninguno;4.93;4.95;Ninguno
+5;Fitnes 28;;Coral;8.6;0.0;42.3;8.55;Aprobado;Ninguno;4.92;4.95;Ninguno
+1;Corriente;;Marrón;0.0;61.0;60.83;23.9;Aprobado;Ninguno;2.55;2.55;Ninguno
+2;Corriente;;Marrón;0.0;55.0;52.07;21.6;Aprobado;Mancha de Aceite;2.55;2.41;Puntual
+3;Corriente;;Marrón;0.0;60.0;60.0;23.0;Aprobado;Ninguno;2.61;2.61;Ninguno
+4;Corriente;;Marrón;0.0;56.0;54.64;21.05;Aprobado;Ninguno;2.66;2.6;Ninguno
+5;Corriente;;Marrón;0.0;54.0;50.61;20.8;Aprobado;Ninguno;2.6;2.43;Ninguno
+6;Corriente;;Marrón;0.0;28.0;28.1;11.46;Aprobado;Ninguno;2.44;2.45;Ninguno
+7;Corriente;;Marrón;0.0;59.0;58.07;23.75;Aprobado;Ninguno;2.48;2.45;Ninguno
+8;Corriente;;Marrón;0.0;60.0;58.77;23.75;Aprobado;Ninguno;2.53;2.47;Ninguno
+1;Corriente;2025-03-10;Marrón;0.0;61.0;56.65;23.15;Aprobado;Huecos;2.63;2.45;Puntual
+2;Corriente;2025-03-10;Marrón;0.0;60.0;56.88;23.2;Aprobado;Idos, Huecos;2.59;2.45;Puntual
+3;Corriente;2025-03-10;Marrón;0.0;60.0;57.39;22.5;Aprobado;Huecos;2.67;2.55;Puntual
+4;Corriente;2025-03-10;Marrón;0.0;60.0;53.18;21.55;Aprobado;Ninguno;2.78;2.47;Ninguno
+5;Corriente;2025-03-10;Marrón;0.0;54.0;53.44;21.45;Aprobado;Huecos;2.52;2.49;Puntual
+6;Corriente;2025-03-10;Marrón;0.0;61.0;57.76;23.3;Aprobado;Ninguno;2.62;2.48;Ninguno
+7;Corriente;2025-03-10;Marrón;0.0;60.0;56.98;23.2;Aprobado;Huecos;2.59;2.46;Puntual
+8;Corriente;2025-03-10;Marrón;0.0;58.0;54.83;22.5;Aprobado;Ninguno;2.58;2.44;Ninguno
+9;Corriente;2025-03-10;Marrón;0.0;57.0;56.22;23.0;Aprobado;Ninguno;2.48;2.44;Ninguno
+10;Corriente;2025-03-10;Marrón;0.0;59.0;55.91;22.45;Aprobado;Sucio;2.63;2.49;Puntual
+11;Corriente;2025-03-10;Marrón;0.0;56.0;55.23;22.8;Aprobado;Huecos;2.46;2.42;Puntual
+12;Corriente;2025-03-10;Marrón;0.0;58.0;56.5;23.4;Aprobado;Ninguno;2.48;2.41;Ninguno
+13;Corriente;2025-03-10;Marrón;0.0;56.0;52.11;21.8;Aprobado;Huecos;2.57;2.39;Puntual
+14;Corriente;2025-03-10;Marrón;0.0;61.0;56.65;23.0;Aprobado;Ninguno;2.65;2.46;Ninguno
+1;Bio Flow;;Blanco;15.04;0.0;96.65;14.75;Aprobado con Desviación;Idos;6.43;6.55;Frecuente
+2;Bio Flow;;Blanco;15.24;0.0;104.07;15.0;Aprobado con Desviación;Idos;6.83;6.94;Frecuente
+3;Bio Flow;;Blanco;15.42;0.0;98.52;15.1;Aprobado;Ninguno;6.39;6.52;Ninguno
+4;Bio Flow;;Blanco;14.45;0.0;97.58;14.0;Aprobado;Ninguno;6.75;6.97;Ninguno
+5;Bio Flow;;Blanco;18.72;0.0;122.7;18.55;Aprobado con Desviación;Idos, Manchas;6.55;6.61;Puntual
+6;Bio Flow;;Blanco;15.54;0.0;99.8;15.25;Aprobado;Ninguno;6.42;6.54;Ninguno
+1;Bio Flow;;Gris;15.18;0.0;94.94;14.9;Aprobado;Ninguno;6.25;6.37;Ninguno
+2;Bio Flow;;Gris;14.62;0.0;93.63;15.2;Aprobado;Ninguno;6.4;6.16;Ninguno
+3;Bio Flow;;Gris;15.84;0.0;95.16;15.9;Aprobado;Ninguno;6.01;5.98;Ninguno
+4;Bio Flow;;Gris;15.54;0.0;96.28;15.4;Aprobado con Desviación;Idos;6.2;6.25;Puntual
+5;Bio Flow;;Gris;15.5;0.0;96.04;15.05;Aprobado;Ninguno;6.2;6.38;Ninguno
+6;Bio Flow;;Gris;15.36;0.0;99.31;14.9;Aprobado;Ninguno;6.47;6.67;Ninguno
+1;Bio Flow;;Negro;10.8;0.0;63.77;10.45;Aprobado;Ninguno;5.9;6.1;Ninguno
+2;Bio Flow;;Negro;14.52;0.0;82.95;14.2;Aprobado;Ninguno;5.71;5.84;Ninguno
+3;Bio Flow;;Negro;10.74;0.0;68.7;10.3;Aprobado;Huecos;6.4;6.67;Puntual
+4;Bio Flow;;Negro;13.14;0.0;77.34;12.85;Aprobado;Idos, Huecos;5.89;6.02;Puntual
+5;Bio Flow;;Negro;16.24;0.0;96.33;16.0;Aprobado;Idos;5.93;6.02;Puntual
+6;Bio Flow;;Negro;15.38;0.0;87.81;15.0;Aprobado;Huecos;5.71;5.85;Puntual
+7;Bio Flow;;Negro;12.52;0.0;82.57;12.05;Aprobado;Huecos;6.6;6.85;Puntual
+8;Bio Flow;;Negro;10.16;0.0;64.63;9.75;Aprobado;Huecos;6.36;6.63;Puntual
+9;Bio Flow;;Negro;15.38;0.0;90.0;15.0;Aprobado;Ninguno;5.85;6.0;Ninguno
+10;Bio Flow;;Negro;14.6;0.0;84.81;14.15;Aprobado;Ninguno;5.81;5.99;Ninguno
+11;Bio Flow;;Negro;13.28;0.0;79.52;12.85;Aprobado;Ninguno;5.99;6.19;Ninguno
+1;Bio Flow;;Negro;12.82;0.0;77.5;12.4;Aprobado;Idos, Manchas, Empates;6.05;6.25;Puntual
+2;Bio Flow;;Negro;13.24;0.0;82.24;12.85;Aprobado;Huecos, Empates;6.21;6.4;Puntual
+3;Bio Flow;;Negro;12.0;0.0;72.43;11.5;Aprobado con Desviación;Ninguno;6.04;6.3;Ninguno
+4;Bio Flow;;Negro;12.06;0.0;75.08;11.7;Aprobado;Huecos, Empates;6.23;6.42;Puntual
+5;Bio Flow;;Negro;12.98;0.0;78.72;12.65;Aprobado;Ninguno;6.06;6.22;Ninguno
+6;Bio Flow;;Negro;10.66;0.0;63.36;10.35;Aprobado;Empates;5.94;6.12;Puntual
+7;Bio Flow;;Negro;10.98;0.0;62.87;10.5;Aprobado con Desviación;Idos, Huecos;5.73;5.99;Frecuente
+8;Bio Flow;;Negro;12.28;0.0;73.86;11.8;Aprobado;Empates;6.01;6.26;Puntual
+9;Bio Flow;;Negro;12.34;0.0;70.64;11.95;Aprobado;Idos, Huecos;5.72;5.91;Puntual
+1;Bahía;;Negro;0.0;50.4;47.84;16.7;Aprobado;Ninguno;3.02;2.86;Ninguno
+2;Bahía;;Negro;0.0;50.0;47.86;16.9;Aprobado;Ninguno;2.96;2.83;Ninguno
+3;Bahía;;Negro;0.0;50.0;47.98;16.4;Aprobado;Ninguno;3.05;2.93;Ninguno
+4;Bahía;;Negro;0.0;50.0;48.5;17.25;Aprobado;Ninguno;2.9;2.81;Ninguno
+1;Bahía;;Morado;0.0;59.8;58.3;20.45;Aprobado;Ninguno;2.92;2.85;Ninguno
+1;Bahía;;Verde Militar;0.0;44.0;43.66;15.85;Aprobado con Desviación;Marcas de Agua;2.78;2.75;Frecuente
+2;Bahía;;Verde Militar;0.0;42.0;40.4;14.75;Aprobado con Desviación;Marcas de Agua;2.85;2.74;Frecuente
+1;Bahía;;Blanco;0.0;0.0;31.3;11.0;Aprobado con Desviación;Ninguno;0.0;2.85;Ninguno
+2;Bahía;;Blanco;0.0;50.0;48.4;17.5;Aprobado con Desviación;Ninguno;2.86;2.77;Ninguno
+1;Bahía;;Azul Cielo;0.0;8.0;7.74;2.65;Aprobado;Ninguno;3.02;2.92;Ninguno
+2;Bahía;;Azul Cielo;0.0;20.0;19.7;6.5;Aprobado;Ninguno;3.08;3.03;Ninguno
+3;Bahía;;Azul Cielo;0.0;20.78;21.3;6.9;Aprobado;Ninguno;3.01;3.09;Ninguno
+4;Bahía;2025-09-12;Negro;0.0;60.0;57.0;20.95;Aprobado;Ninguno;2.86;2.72;Ninguno
+3;Bahía;2025-09-12;Negro;0.0;59.0;55.88;17.4;Aprobado;Ninguno;3.39;3.21;Ninguno
+5;Bahía;2025-09-12;Negro;0.0;60.0;56.2;17.65;Aprobado;Idos, Marcas de Agua;3.4;3.18;Puntual
+6;Bahía;2025-09-12;Negro;0.0;28.0;27.21;9.8;Aprobado;Ninguno;2.86;2.78;Ninguno
+1;Bahía;2025-09-12;Negro;0.0;60.0;56.35;20.05;Aprobado;Ninguno;2.99;2.81;Ninguno
+2;Bahía;2025-09-12;Negro;0.0;38.7;35.68;12.35;Aprobado;Marcas de Agua;3.13;2.89;Puntual
+2;Bahía;2025-09-12;Azul Marino;0.0;70.0;69.44;23.8;Aprobado;Ninguno;2.94;2.92;Ninguno
+3;Bahía;2025-09-12;Azul Marino;0.0;0.0;64.06;22.75;Aprobado;Ninguno;0.0;2.82;Ninguno
+1;Bahía;2025-09-12;Azul Marino;0.0;49.6;45.26;16.1;Aprobado;Idos;3.08;2.81;Puntual
+1;Bahía;2025-10-12;Verde Militar;0.0;49.6;47.3;17.25;Aprobado;Marcas de Agua;2.88;2.74;Puntual
+2;Bahía;2025-10-12;Verde Militar;0.0;49.6;47.58;17.0;Aprobado;Ninguno;2.92;2.8;Ninguno
+3;Bahía;2025-10-12;Verde Militar;0.0;21.0;20.93;7.15;Aprobado;Marcas de Agua;2.94;2.93;Puntual
+4;Bahía;2025-10-12;Verde Militar;0.0;32.4;31.62;11.6;Aprobado;Marcas de Agua;2.79;2.73;Puntual
+5;Bahía;2025-10-12;Verde Militar;0.0;39.2;37.12;13.4;Aprobado;Marcas de Agua;2.93;2.77;Puntual
+1;Bahía;2025-10-12;Verde;0.0;57.5;53.95;20.2;Aprobado;Marcas de Agua;2.85;2.67;Puntual
+2;Bahía;2025-10-12;Verde;0.0;32.0;30.75;10.95;Aprobado;Idos;2.92;2.81;Puntual
+3;Bahía;2025-10-12;Verde;0.0;31.0;30.67;11.5;Aprobado;Marcas de Agua;2.7;2.67;Puntual
+1;Bahía;2025-10-12;Kaki;0.0;39.2;39.2;13.25;Aprobado;Huecos;2.96;2.96;Puntual
+5;Bahía;2025-10-12;Kaki;0.0;69.9;65.41;23.0;Aprobado;Ninguno;3.04;2.84;Ninguno
+4;Bahía;2025-10-12;Kaki;0.0;56.4;51.3;19.95;Aprobado;Ninguno;2.83;2.57;Ninguno
+6;Bahía;2025-10-12;Kaki;0.0;26.0;25.39;9.0;Aprobado;Ninguno;2.89;2.82;Ninguno
+3;Bahía;2025-10-12;Kaki;0.0;37.0;35.48;12.85;Aprobado;Ninguno;2.88;2.76;Ninguno
+2;Bahía;2025-10-12;Kaki;0.0;69.8;66.0;23.35;Aprobado;Ninguno;2.99;2.83;Ninguno
+4;Bahía;;Blanco;0.0;50.7;49.27;18.06;Aprobado;Ninguno;2.81;2.73;Ninguno
+5;Bahía;;Blanco;0.0;50.5;46.97;16.08;Aprobado;Ninguno;3.14;2.92;Ninguno
+2;Bahía;;Blanco;0.0;59.3;59.16;22.14;Aprobado;Idos, Manchas;2.68;2.67;Frecuente
+3;Bahía;;Blanco;0.0;59.4;58.72;22.14;Aprobado;Manchas;2.68;2.65;Puntual
+1;Bahía;;Blanco;0.0;26.3;26.12;9.92;Aprobado;Ninguno;2.65;2.63;Ninguno
+2;Bahía;;Verde Militar;0.0;32.4;31.05;10.6;Aprobado;Marcas de Agua;3.06;2.93;Puntual
+1;Bahía;;Verde Militar;0.0;28.0;26.61;8.98;Aprobado;Marcas de Agua;3.12;2.96;Puntual
+3;Bahía;;Verde Militar;0.0;44.1;45.6;14.8;Aprobado;Ninguno;2.98;3.08;Ninguno
+5;Bahía;;Morado;0.0;59.6;57.3;20.84;Aprobado;Marcas de Agua;2.86;2.75;Puntual
+6;Bahía;;Morado;0.0;60.0;57.19;21.3;Aprobado;Marcas de Agua;2.82;2.68;Puntual
+1;Bahía;;Azul Marino;0.0;50.0;48.14;15.62;Rechazado;Ninguno;3.2;3.08;Ninguno
+2;Bahía;;Azul Marino;0.0;50.0;45.52;15.36;Rechazado;Marcas de Agua;3.26;2.96;Puntual
+7;Bahía;;Negro;0.0;59.4;55.89;19.56;Aprobado;Idos, Marcas de Agua;3.04;2.86;Puntual
+8;Bahía;;Negro;0.0;59.8;57.34;20.1;Aprobado;Idos;2.98;2.85;Puntual
+9;Bahía;;Negro;0.0;59.4;54.83;18.62;Aprobado;Ninguno;3.19;2.94;Ninguno
+10;Bahía;;Negro;0.0;49.4;54.97;19.38;Aprobado;Marcas de Agua;2.55;2.84;Puntual
+4;Bahía;;Negro;0.0;59.5;58.15;20.98;Aprobado;Ninguno;2.84;2.77;Ninguno
+1;Bahía;;Negro;0.0;64.9;60.0;20.58;Aprobado;Idos, Huecos, Marcas de Agua;3.15;2.92;Frecuente
+5;Bahía;;Negro;0.0;59.4;55.99;20.98;Aprobado;Marcas de Agua;2.83;2.67;Puntual
+2;Bahía;;Negro;0.0;72.1;67.71;24.4;Aprobado;Idos, Huecos, Marcas de Agua;2.95;2.78;Frecuente
+3;Bahía;;Negro;0.0;59.6;56.16;19.48;Aprobado;Marcas de Agua;3.06;2.88;Puntual
+6;Bahía;;Negro;0.0;48.4;45.68;16.38;Aprobado;Idos;2.95;2.79;Puntual
+3;Bahía;;Morado;0.0;50.0;47.75;17.88;Aprobado;Idos, Marcas de Agua;2.8;2.67;Frecuente
+4;Bahía;;Morado;0.0;56.5;53.67;19.98;Aprobado;Marcas de Agua;2.83;2.69;Puntual
+1;Bahía;;Morado;0.0;41.2;38.32;14.54;Aprobado;Marcas de Agua;2.83;2.64;Puntual
+2;Bahía;;Morado;0.0;34.7;31.94;12.26;Aprobado;Ninguno;2.83;2.61;Ninguno
+10;Bahamas;;Blanco;18.0;0.0;54.7;0.0;Aprobado;Ninguno;3.04;0.0;Ninguno
+2;Bahamas;;Negro;18.6;0.0;58.38;18.9;Aprobado;Ninguno;3.14;3.09;Ninguno
+7;Bahamas;;Verde Militar;18.15;0.0;59.28;18.6;Aprobado;Ninguno;3.27;3.19;Ninguno
+11;Bahamas;;Blanco;12.47;0.0;38.83;12.5;Aprobado;Ninguno;3.11;3.11;Ninguno
+9;Bahamas;;Blanco;17.15;0.0;54.34;17.25;Aprobado;Ninguno;3.17;3.15;Ninguno
+3;Bahamas;2025-03-11;Blanco;18.25;0.0;57.44;18.5;Aprobado con Desviación;Idos, Manchas;3.15;3.1;Frecuente
+2;Bahamas;2025-03-11;Blanco;58.9;0.0;58.9;18.65;Aprobado con Desviación;Idos, Manchas;1.0;3.16;Frecuente
+1;Bahamas;2025-04-11;Negro;18.25;0.0;57.59;18.25;Aprobado;Ninguno;3.16;3.16;Ninguno
+1;Bahamas;2025-04-11;Blanco;17.95;0.0;55.52;18.95;Aprobado;Ninguno;3.09;2.93;Ninguno
+8;Bahamas;2025-04-11;Blanco;18.25;0.0;55.67;18.45;Aprobado con Desviación;Manchas, Huecos;3.05;3.02;Frecuente
+7;Bahamas;2025-04-11;Blanco;18.05;0.0;57.24;18.15;Aprobado;Ninguno;3.17;3.15;Ninguno
+6;Bahamas;2025-04-11;Blanco;17.1;0.0;55.49;17.3;Aprobado;Ninguno;3.25;3.21;Ninguno
+5;Bahamas;2025-04-11;Blanco;18.65;0.0;59.4;18.85;Aprobado;Ninguno;3.18;3.15;Ninguno
+4;Bahamas;2025-04-11;Blanco;18.6;0.0;58.29;18.65;Aprobado;Ninguno;3.13;3.13;Ninguno
+4;Bahamas;2025-04-11;Verde Militar;18.15;0.0;59.17;18.45;Aprobado;Ninguno;3.26;3.21;Ninguno
+5;Bahamas;2025-04-11;Verde Militar;18.6;0.0;62.68;19.1;Aprobado;Ninguno;3.37;3.28;Ninguno
+6;Bahamas;2025-04-11;Verde Militar;18.6;0.0;60.72;18.85;Aprobado;Ninguno;3.26;3.22;Ninguno
+1;Bahamas;2025-04-11;Verde Militar;18.4;0.0;61.97;18.9;Aprobado;Idos;3.37;3.28;Puntual
+2;Bahamas;2025-04-11;Verde Militar;18.6;0.0;61.15;19.05;Aprobado;Ninguno;3.29;3.21;Ninguno
+3;Bahamas;2025-05-11;Verde Militar;18.3;0.0;62.2;18.7;Aprobado con Desviación;Manchas, Empates;3.4;3.33;Puntual
+9;Bahamas;2025-06-11;Negro;18.5;0.0;59.02;18.75;Aprobado;Ninguno;3.19;3.15;Ninguno
+3;Bahamas;2025-06-11;Negro;18.9;0.0;58.95;19.15;Aprobado;Ninguno;3.12;3.08;Ninguno
+4;Bahamas;2025-06-11;Negro;18.55;0.0;59.19;18.75;Aprobado;Ninguno;3.19;3.16;Ninguno
+5;Bahamas;2025-06-11;Negro;18.3;0.0;57.66;18.75;Aprobado;Ninguno;3.15;3.08;Ninguno
+6;Bahamas;2025-06-11;Negro;18.75;0.0;59.51;19.25;Aprobado;Ninguno;3.17;3.09;Ninguno
+7;Bahamas;2025-06-11;Negro;18.55;0.0;58.95;18.9;Aprobado;Ninguno;3.18;3.12;Ninguno
+8;Bahamas;2025-06-11;Negro;18.6;0.0;59.15;18.95;Aprobado;Ninguno;3.18;3.12;Ninguno
+10;Bahamas;2025-06-11;Negro;18.8;0.0;58.41;19.05;Aprobado;Ninguno;3.11;3.07;Ninguno
+11;Bahamas;2025-06-11;Negro;10.48;0.0;30.45;10.2;Aprobado;Ninguno;2.91;2.99;Ninguno
+1;Bahamas;;Blanco;17.35;0.0;54.43;17.6;Aprobado;Ninguno;3.14;3.09;Ninguno
+2;Bahamas;;Blanco;18.0;0.0;56.72;18.2;Aprobado;Idos;3.15;3.12;Frecuente
+3;Bahamas;;Blanco;18.0;0.0;56.85;18.15;Aprobado;Ninguno;3.16;3.13;Ninguno
+4;Bahamas;;Blanco;16.95;0.0;54.1;17.2;Aprobado;Ninguno;3.19;3.15;Ninguno
+5;Bahamas;;Blanco;18.1;0.0;57.38;18.45;Aprobado;Ninguno;3.17;3.11;Ninguno
+6;Bahamas;;Blanco;17.6;0.0;40.6;16.7;Aprobado;Ninguno;2.31;2.43;Ninguno
+7;Bahamas;;Blanco;17.45;0.0;54.35;17.85;Aprobado;Ninguno;3.11;3.04;Ninguno
+8;Bahamas;;Blanco;5.71;0.0;17.16;5.7;Aprobado;Ninguno;3.01;3.01;Ninguno
+1;Bahamas;;Verde Militar;18.45;0.0;62.02;18.85;Aprobado;Ninguno;3.36;3.29;Ninguno
+2;Bahamas;;Verde Militar;13.95;0.0;43.49;14.25;Aprobado;Ninguno;3.12;3.05;Ninguno
+1;Bahamas;;Negro;18.55;0.0;58.08;19.0;Aprobado;Huecos;3.13;3.06;Puntual
+2;Bahamas;;Negro;18.35;0.0;58.27;18.6;Aprobado;Idos;3.18;3.13;Puntual
+3;Bahamas;;Negro;18.7;0.0;60.04;18.9;Aprobado;Ninguno;3.21;3.18;Ninguno
+4;Bahamas;;Negro;18.4;0.0;59.13;18.5;Aprobado;Ninguno;3.21;3.2;Ninguno
+5;Bahamas;;Negro;6.6;0.0;21.47;6.8;Aprobado;Ninguno;3.25;3.16;Ninguno
+4;Bahamas;2026-11-05;Blanco;18.52;0.0;58.42;18.56;Aprobado;Idos, Manchas;3.15;3.15;Frecuente
+1;Bahamas;2026-11-05;Blanco;18.15;0.0;57.38;18.34;Aprobado;Idos, Manchas;3.16;3.13;Puntual
+3;Bahamas;2026-11-05;Blanco;18.05;0.0;58.02;18.3;Aprobado;Idos, Huecos;3.21;3.17;Puntual
+2;Bahamas;2026-11-05;Blanco;17.85;0.0;55.84;18.14;Aprobado;Idos, Manchas;3.13;3.08;Frecuente
+1;Bahamas;2026-12-05;Blanco;16.75;0.0;55.42;17.02;Aprobado;Manchas, Sucio;3.31;3.26;Frecuente
+2;Bahamas;2026-12-05;Blanco;18.1;0.0;56.2;18.3;Aprobado;Idos, Manchas;3.1;3.07;Frecuente
+3;Bahamas;2026-12-05;Blanco;10.25;0.0;57.02;18.48;Aprobado;Ninguno;5.56;3.09;Ninguno
+4;Bahamas;2026-12-05;Blanco;6.0;0.0;18.3;6.04;Aprobado;Manchas;3.05;3.03;Puntual
+1;Bahamas;2026-12-05;Negro;18.25;0.0;59.5;18.6;Aprobado;Ninguno;3.26;3.2;Ninguno
+2;Bahamas;2026-12-05;Negro;18.56;0.0;59.49;18.92;Aprobado;Ninguno;3.21;3.14;Ninguno
+3;Bahamas;2026-12-05;Negro;18.7;0.0;59.76;19.08;Aprobado;Ninguno;3.2;3.13;Ninguno
+4;Bahamas;2026-12-05;Negro;18.12;0.0;58.64;18.44;Aprobado;Ninguno;3.24;3.18;Ninguno
+5;Bahamas;2026-12-05;Negro;6.25;0.0;20.09;6.36;Aprobado;Ninguno;3.21;3.16;Ninguno
+1;Viori Repel;;Vinotinto;0.0;154.0;142.32;28.25;Aprobado;Ninguno;5.45;5.04;Ninguno
+1;Viori Repel;;Verde Menta;0.0;74.0;66.63;12.75;Aprobado con Desviación;Idos, Manchas;5.8;5.23;Puntual
+1;Viori Repel;;Verde Menta;0.0;18.01;17.28;3.1;Aprobado;Ninguno;5.81;5.57;Ninguno
+1;Viori Repel;;Azul Rey;0.0;88.0;83.81;17.0;Aprobado;Ninguno;5.18;4.93;Ninguno
+1;Viori Repel;;Verde Militar;0.0;150.0;141.4;27.25;Aprobado;Ninguno;5.5;5.19;Ninguno
+1;Viori Repel;;Negro;0.0;130.0;122.4;23.65;Aprobado con Desviación;Idos;5.5;5.18;Puntual
+2;Viori Repel;;Negro;0.0;86.0;82.67;15.65;Aprobado;Ninguno;5.5;5.28;Ninguno
+3;Viori Repel;;Negro;0.0;55.0;54.2;9.95;Aprobado;Ninguno;5.53;5.45;Ninguno
+1;Viori Repel;;Verde Manzana;0.0;25.0;24.6;4.4;Aprobado;Idos;5.68;5.59;Puntual
+1;Viori Repel;;Verde Militar;0.0;25.0;23.67;4.55;Aprobado;Idos;5.49;5.2;Frecuente
+1;Viori Repel;;Azul Cielo;0.0;25.76;20.87;4.45;Aprobado;Ninguno;5.79;4.69;Ninguno
+1;Viori Repel;;Vinotinto;0.0;24.0;21.9;4.7;Aprobado;Ninguno;5.11;4.66;Ninguno
+2;Viori Repel;2025-09-12;Negro;0.0;50.0;42.72;9.5;Aprobado;Ninguno;5.26;4.5;Ninguno
+1;Viori Repel;2025-09-12;Negro;0.0;41.0;41.0;6.9;Aprobado;Ninguno;5.94;5.94;Ninguno
+1;Viori Repel;2025-09-12;Azul Cielo;0.0;23.0;21.71;4.4;Aprobado;Idos;5.23;4.93;Puntual
+1;Viori Repel;2025-09-12;Verde Militar;0.0;20.0;17.47;3.37;Aprobado;Idos;5.93;5.18;Puntual
+1;Viori Repel;2025-09-12;Vinotinto;0.0;20.0;12.58;4.05;Aprobado;Idos;4.94;3.11;Puntual
+1;City New;;Blanco;14.95;0.0;72.25;14.4;Aprobado con Desviación;Idos, Manchas, Huecos;4.83;5.02;Puntual
+2;City New;;Blanco;14.14;0.0;56.98;13.6;Aprobado;Ninguno;4.03;4.19;Ninguno
+3;City New;;Blanco;15.02;0.0;72.63;14.55;Aprobado;Ninguno;4.84;4.99;Ninguno
+4;City New;;Blanco;14.68;0.0;70.03;14.15;Aprobado;Ninguno;4.77;4.95;Ninguno
+5;City New;;Blanco;15.53;0.0;77.6;14.95;Aprobado;Ninguno;5.0;5.19;Ninguno
+6;City New;;Blanco;15.19;0.0;77.63;14.7;Aprobado;Ninguno;5.11;5.28;Ninguno
+7;City New;;Blanco;15.06;0.0;72.85;14.6;Aprobado;Ninguno;4.84;4.99;Ninguno
+8;City New;;Blanco;15.2;0.0;73.11;14.7;Aprobado con Desviación;Idos;4.81;4.97;Puntual
+9;City New;;Blanco;15.63;0.0;78.54;15.05;Aprobado con Desviación;Idos;5.02;5.22;Puntual
+10;City New;;Blanco;15.53;0.0;75.09;14.95;Aprobado;Ninguno;4.84;5.02;Ninguno
+11;City New;;Blanco;15.22;0.0;74.43;14.7;Aprobado;Ninguno;4.89;5.06;Ninguno
+12;City New;;Blanco;14.89;0.0;71.41;14.45;Aprobado;Ninguno;4.8;4.94;Ninguno
+13;City New;;Blanco;15.0;0.0;71.34;14.45;Aprobado;Idos;4.76;4.94;Puntual
+14;City New;;Blanco;13.44;0.0;66.09;11.8;Aprobado;Ninguno;4.92;5.6;Ninguno
+1;City New;;Blanco;15.34;0.0;70.69;15.1;Aprobado;Idos;4.61;4.68;Puntual
+2;City New;;Blanco;15.41;0.0;73.89;14.9;Aprobado;Idos;4.79;4.96;Puntual
+3;City New;;Blanco;15.26;0.0;63.0;14.85;Aprobado;Huecos, Empates;4.13;4.24;Puntual
+4;City New;;Blanco;15.18;0.0;71.2;14.65;Aprobado;Huecos;4.69;4.86;Puntual
+5;City New;;Blanco;15.27;0.0;72.56;14.7;Aprobado;Ninguno;4.75;4.94;Ninguno
+6;City New;;Blanco;15.45;0.0;76.46;14.9;Aprobado;Idos, Manchas;4.95;5.13;Frecuente
+7;City New;;Blanco;15.53;0.0;71.18;15.0;Aprobado;Manchas, Huecos;4.58;4.75;Frecuente
+8;City New;;Blanco;15.08;0.0;69.5;14.6;Aprobado;Idos, Sucio;4.61;4.76;Puntual
+9;City New;;Blanco;15.61;0.0;74.68;15.15;Aprobado;Manchas, Huecos;4.78;4.93;Puntual
+10;City New;;Blanco;15.32;0.0;73.09;14.8;Aprobado;Ninguno;4.77;4.94;Ninguno
